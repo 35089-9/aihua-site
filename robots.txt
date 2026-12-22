@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://35089-9.github.io/aihua-site/sitemap.xml
