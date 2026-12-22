@@ -7,13 +7,12 @@
 双击打开 `index.html` 即可，不需要构建、服务器或网络连接。
 部署到虚拟主机 / 静态托管时，把本文件夹内的全部内容上传到网站根目录即可。
 
-## 上线到 AH666.com
+## 当前上线状态
 
-- 站点已写入 `https://ah666.com/` 的 canonical、Open Graph 和 sitemap 信息。
-- `CNAME` 内容为 `ah666.com`（GitHub Pages 可直接识别）。
-- 在域名注册商 / DNS 服务商处，把 `ah666.com` 解析到你的托管服务（按托管商给出的 A / AAAA / CNAME 记录配置），再在托管后台绑定 `ah666.com` 并开启 HTTPS。
-- 域名本身是否已经生效，取决于你的 DNS 与托管账号；这些文件不会自动替你完成域名解析。
-
+- GitHub Pages 预览地址：https://35089-9.github.io/aihua-site/
+- 预览部署已将 canonical、Open Graph、robots、sitemap 以及 Web App manifest 的地址改为上面的预览地址，确保在 github.io 子路径下正常工作。
+- 原始 `aihua-site/` 素材仍以 `https://ah666.com/` 为正式域名，并保留 `CNAME`（`ah666.com`）。经检查，`ah666.com` 当前的 DNS 并未指向 GitHub Pages，因此这次预览部署没有上传 CNAME，也没有在 GitHub 绑定该自定义域名，避免 github.io 地址被重定向到无法访问的站点。
+- 如需让 `https://ah666.com/` 正式上线：先将域名 DNS 按 GitHub Pages 要求解析并完成域名验证，再启用自定义域名和 HTTPS，最后用原始正式素材重新部署。
 ## 已实现的内容
 
 - 响应式首页：桌面、平板、手机三档布局。
