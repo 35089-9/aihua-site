@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>03. A 60-second scan — aihua</title>
+  <meta name="description" content="Forget the tiny parts for a moment. A board tells you what it does through its edges, its connectors and its repeated patterns.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-03-reading-a-board.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-03-reading-a-board.html">
+  <meta property="og:title" content="03. A 60-second scan — aihua">
+  <meta property="og:description" content="Forget the tiny parts for a moment. A board tells you what it does through its edges, its connectors and its repeated patterns.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="03. A 60-second scan — aihua">
+  <meta name="twitter:description" content="Forget the tiny parts for a moment. A board tells you what it does through its edges, its connectors and its repeated patterns.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #4BE3A3;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 03</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 01 · FOUNDATIONS</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 03 OF 24</span></div>
+          <h1>How to read a board in 60 seconds</h1>
+          <p class="lesson-dek">Forget the tiny parts for a moment. A board tells you what it does through its edges, its connectors and its repeated patterns.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">01 · FIRST CONTACT</span>
+            <span class="meta-chip">6 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-cutout">
+          <img src="assets/course/starhub-red-board.webp" alt="A red StarHub SH2 board with columns of repeated white connectors and driver chips." width="1200" height="1000" fetchpriority="high">
+          <figcaption>Repeated columns of connectors and driver ICs are a clue that this red board serves many channels. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Work from the edges of a board inward.</li><li>Trace where power likely enters and how it is protected.</li><li>Use connectors, repeated blocks and polarity marks to form first hypotheses.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Edges first: connectors show how a board talks</h2>
+<p>A board&#x27;s connectors are where signals and power enter or leave. Before reading chip labels, scan the perimeter. Pluggable terminal blocks suggest wires bolted into a machine. An RJ45 jack suggests a network cable. A barrel jack suggests an external DC adapter. HDMI, USB, audio jacks or card slots hint at a consumer device or a development platform.</p>
+<p>On the red hub board above, rows of similar white sockets fill most of the surface. Each socket sits beside a repeated driver channel. You do not need a schematic to suspect that this board exists to fan out many similar connections — even before its name confirms the idea.</p>
+</section><section class="article-section" id="section-2">
+<h2>Follow power, then look for protection</h2>
+<p>Find the thickest or most obvious power entry: a barrel jack, a green terminal, a USB connector or a battery lead. Nearby, look for a fuse, a protection diode or a bank of filter capacitors. Then move inward toward inductors and regulators. Power usually travels from a robust input toward smaller, cleaner low-voltage rails.</p>
+<p>Protection sits near the outside world for a reason: a surge arriving on a cable should be stopped before it reaches the processor. On an industrial board you would expect more protection than on a short USB-powered gadget.</p>
+</section><section class="article-section" id="section-3">
+<h2>Repetition, polarity and markings</h2>
+<p>Repeated identical blocks are a strong signal of multi-channel hardware: several relays, several motor drivers, several LED channels or several identical sensor inputs. Count the blocks and look for channel labels.</p>
+<p>Polarity matters everywhere. Diodes have a band at the cathode end; electrolytic capacitors have a marked negative side; connectors key their pins; chips mark pin 1 with a dot, notch or bevelled edge. Those marks are decided during design and inspection. A board with many identical channels is efficient to design, but it also concentrates risk: one wrong polarity convention repeated across eight channels can create eight faults.</p>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>A fast first scan: connectors → power entry → protection → big loads → repeated blocks → silkscreen labels. Details can be checked later; the goal is a map, not a proof.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="0" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">A board has four identical driver chips in a row, each wired to its own output terminal. What is the most reasonable first guess?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>It is a four-channel output board</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>It contains four separate power supplies</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>It has no connectors</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>It must be a bare PCB</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">Four identical chips next to four similar outputs usually mean four channels of the same function. You would then check labels and datasheets to confirm.</span><span class="quiz-retry" hidden>Look for repeated structure. Four similar chips feeding four similar terminals usually point to repeated channels of one function.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Open the Board Atlas and pick one board from each category. Before reading its notes, write down one connector, one likely power entry and one repeated block you notice.</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>Reference designator</dt><dd>A short code such as U1, R12 or J4 that links a physical part to the BOM and schematic.</dd></div><div class="term-row"><dt>Polarity</dt><dd>Which way a component or connector must be oriented; reversing it can stop the circuit or damage it.</dd></div><div class="term-row"><dt>Pin 1 marker</dt><dd>A dot, notch or other mark that identifies the first pin of an IC or connector.</dd></div><div class="term-row"><dt>Load</dt><dd>A circuit or device that consumes current or produces a useful output.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="reading-a-board" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Edges first: connectors show how a board talks</a><a href="#section-2">Follow power, then look for protection</a><a href="#section-3">Repetition, polarity and markings</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-02-meet-the-a64-board.html"><span class="dir">← PREVIOUS LESSON</span><strong>02 · Meet the board</strong></a><a class="pager-link next" href="lesson-04-from-idea-to-files.html"><span class="dir">NEXT LESSON →</span><strong>04 · Idea → files</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

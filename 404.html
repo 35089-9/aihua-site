@@ -7,9 +7,10 @@
   <meta name="theme-color" content="#0B1218">
   <meta name="robots" content="noindex">
   <title>404 — aihua</title>
-  <link rel="icon" href="./assets/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="/aihua-site/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/aihua-site/assets/favicon-32.png">
+  <link rel="stylesheet" href="/aihua-site/styles.css">
+  <link rel="stylesheet" href="/aihua-site/learn.css">
   <style>
     .not-found {
       position: relative;
@@ -45,23 +46,28 @@
     }
     .not-found h1 span { color: var(--neon); }
     .not-found p { max-width: 500px; margin: 23px 0 0; color: var(--muted); font-size: 17px; line-height: 1.8; }
-    .not-found .btn-neon { margin-top: 31px; }
+    .not-found .page-actions { margin-top: 31px; }
+    .not-found .page-actions .btn-neon { margin-top: 0; }
+    .not-found .page-actions .btn-ghost { font-size: 15px; }
   </style>
 </head>
 <body>
   <main class="not-found">
     <div class="not-found-inner">
-      <a class="brand" href="./index.html" aria-label="aihua — home">
-        <img class="brand-icon" src="./assets/aihua-icon.png" width="52" height="52" alt="">
-        <span class="brand-copy"><span class="brand-name">aihua</span><span class="brand-domain">AH666.com</span></span>
+      <a class="brand" href="/aihua-site/" aria-label="aihua — home">
+        <img class="brand-icon" src="/aihua-site/assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy"><span class="brand-name">aihua</span><span class="brand-domain">PCB STARTER LAB</span></span>
       </a>
       <div class="kicker">404 / OFF THE BOARD</div>
       <h1>This trace goes <span>nowhere.</span></h1>
       <p>The page you're looking for isn't part of this board. Head back to the lessons and keep reading.</p>
-      <a class="btn-neon" href="./index.html">
-        Back to AH666.com
-        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-      </a>
+      <div class="page-actions">
+        <a class="btn-neon" href="/aihua-site/">
+          Back to the lessons
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn-ghost" href="/aihua-site/courses.html">Open the course library ↗</a>
+      </div>
     </div>
   </main>
 </body>

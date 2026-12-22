@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>21. Read the paperwork — aihua</title>
+  <meta name="description" content="A test report is not a receipt. Read it like a short contract: what was tested, on which lot, against which rule, and what happened?">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-21-quality-documents.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-21-quality-documents.html">
+  <meta property="og:title" content="21. Read the paperwork — aihua">
+  <meta property="og:description" content="A test report is not a receipt. Read it like a short contract: what was tested, on which lot, against which rule, and what happened?">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="21. Read the paperwork — aihua">
+  <meta name="twitter:description" content="A test report is not a receipt. Read it like a short contract: what was tested, on which lot, against which rule, and what happened?">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #FFD36E;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 21</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 04 · PEOPLE, PROOF &amp; QUESTIONS</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 21 OF 24</span></div>
+          <h1>How to read quality documents</h1>
+          <p class="lesson-dek">A test report is not a receipt. Read it like a short contract: what was tested, on which lot, against which rule, and what happened?</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">04 · INSIDE THE FACTORY</span>
+            <span class="meta-chip">6 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-scene">
+          <img src="assets/course/iqc-station.webp" alt="An incoming quality-control station with inspectors, a computer, binders and a sign reading IQC inspection area." width="1200" height="1000" fetchpriority="high">
+          <figcaption>An incoming-quality inspection area. A record is only useful if it points to a defined lot, revision and acceptance rule. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Identify the common documents in a PCB/PCBA order.</li><li>Check that a test report belongs to the exact boards you received.</li><li>Know what to ask when something fails.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>The document set</h2>
+<p>Different documents answer different questions. A fabrication drawing and stack-up define the board: layer count, material, copper weight, finish, impedance targets and tolerances. A BOM defines approved parts and alternates; an assembly drawing shows placement and special notes. A certificate of conformance (CoC) states that the supplier believes the goods meet the specified requirements. Test reports record measured results. A first-article inspection report (FAI) documents the detailed check of the first unit before a run proceeds.</p>
+<p>No single document is enough. The drawing is the requirement; the CoC is a declaration; the test report is evidence; the packing list and labels tie the physical goods to the order. Read them together.</p>
+</section><section class="article-section" id="section-2">
+<h2>How to verify a report</h2>
+<p>First match identifiers: part number, revision, lot number, serial range, quantity, date and test program version. A polished report for revision B means nothing if you received revision C. Check units, limits and sample size: did they test every board or a sample? For which tests? Were failures reworked and retested? Are raw values or only pass/fail stamps shown?</p>
+<p>Then look for traceability. A CoC with no lot reference is generic. A test file that links a serial number to a measured result is much stronger. For bigger orders, ask how the factory keeps the records and whether you can receive a digital copy with the shipment.</p>
+</section><section class="article-section" id="section-3">
+<h2>When something fails</h2>
+<p>A non-conforming board should be identified, quarantined and documented. The supplier should investigate root cause, not only symptom. Corrective and preventive action (CAPA) records and 8D reports are structured ways to do that: contain the problem, describe it, find root causes, choose and verify actions, then prevent recurrence. Ask for evidence that the corrective action worked on later lots.</p>
+<p>If a supplier only says “we will be more careful”, there is no system to improve. If they can show inspection data before and after a change, containment quantities and a corrective-action record with an owner and date, you are looking at a quality process rather than a promise.</p>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>The most useful question is often simply: “Can you show me the record for this exact lot and revision?”</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="1" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">Which evidence best links a test report to the exact boards you received?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>A matching company logo</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>Matching part number, revision, lot or serial range and date</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>A higher number of pages</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>A bright green checkmark on the cover</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">Identifiers connect a record to physical goods. Without part, revision and lot/serial links, the report may belong to a different build.</span><span class="quiz-retry" hidden>Think like an auditor. Which details would let you trace the report to the specific goods on your incoming inspection bench?</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Find a sample certificate or test report online. Identify its issuer, scope, revision, date and lot or serial reference, then write one thing it does not prove.</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>Certificate of conformance (CoC)</dt><dd>A supplier&#x27;s formal declaration that goods conform to the stated requirements.</dd></div><div class="term-row"><dt>First-article inspection (FAI)</dt><dd>A detailed check of the first unit against drawings and specifications before a run.</dd></div><div class="term-row"><dt>Lot number</dt><dd>An identifier for a group of boards or materials made under the same conditions; links goods to records.</dd></div><div class="term-row"><dt>8D report</dt><dd>A structured eight-discipline method for containing and solving a quality problem.</dd></div><div class="term-row"><dt>CAPA</dt><dd>Corrective and preventive action: a process for fixing root causes and preventing recurrence.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="quality-documents" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">The document set</a><a href="#section-2">How to verify a report</a><a href="#section-3">When something fails</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-20-certifications-decoded.html"><span class="dir">← PREVIOUS LESSON</span><strong>20 · Certificates decoded</strong></a><a class="pager-link next" href="lesson-22-supplier-questions.html"><span class="dir">NEXT LESSON →</span><strong>22 · 12 sharper questions</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

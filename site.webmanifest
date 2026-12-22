@@ -1,9 +1,10 @@
 {
   "name": "aihua — Learn to read a board first",
   "short_name": "aihua",
-  "description": "A zero-jargon PCB / PCBA starter course from AH666.com.",
-  "start_url": "/aihua-site/",
-  "scope": "/aihua-site/",
+  "description": "A friendly PCB / PCBA starter course with 24 lessons, a real-board atlas and a factory walkthrough.",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
   "display": "standalone",
   "background_color": "#0B1218",
   "theme_color": "#0B1218",

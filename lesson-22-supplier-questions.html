@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>22. 12 sharper questions — aihua</title>
+  <meta name="description" content="Capability sheets list what a factory can do. Good questions reveal what it actually does, how it proves it and how it handles trouble.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-22-supplier-questions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-22-supplier-questions.html">
+  <meta property="og:title" content="22. 12 sharper questions — aihua">
+  <meta property="og:description" content="Capability sheets list what a factory can do. Good questions reveal what it actually does, how it proves it and how it handles trouble.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="22. 12 sharper questions — aihua">
+  <meta name="twitter:description" content="Capability sheets list what a factory can do. Good questions reveal what it actually does, how it proves it and how it handles trouble.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #FFD36E;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 22</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 04 · PEOPLE, PROOF &amp; QUESTIONS</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 22 OF 24</span></div>
+          <h1>12 questions to ask a PCB/PCBA partner</h1>
+          <p class="lesson-dek">Capability sheets list what a factory can do. Good questions reveal what it actually does, how it proves it and how it handles trouble.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">04 · INSIDE THE FACTORY</span>
+            <span class="meta-chip">7 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-scene">
+          <img src="assets/factory-smt-lines.webp" alt="A row of SMT machines extending down a clean production floor at a PCBA factory." width="1200" height="1000" fetchpriority="high">
+          <figcaption>A production floor says a lot about equipment. The useful follow-ups are about evidence, ownership and change control. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Ask useful questions across design hand-off, materials, inspection and failure handling.</li><li>Tell a capability claim from supporting evidence.</li><li>Use the 12-question checklist before placing an order.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Design and hand-off</h2>
+<p>A factory that reviews your files before quoting is already giving you information. Ask who performs the DFM review, how they feed back changes, which design rules they use for your stack-up and what they need for assembly (BOM format, placement file, approved alternates, Gerber revisions). A good NPI process should include a first-article plan, not just a price.</p>
+<p>If the sales contact cannot connect you to a process engineer on a new design, the hand-off may be fragile. You do not need a dedicated engineer on day one, but you do need a named owner for technical questions.</p>
+</section><section class="article-section" id="section-2">
+<h2>Materials and process control</h2>
+<p>Ask how incoming components and laminates are verified, how moisture-sensitive and ESD-sensitive parts are stored, and how component substitutions are approved. If a part on your BOM becomes unavailable, who decides the alternate and how is it validated? What happens if a laminate supplier changes a resin formulation or a part changes its date-code handling? Strong answer: a documented change-notification and re-qualification path — not “we will find something similar”.</p>
+</section><section class="article-section" id="section-3">
+<h2>Inspection, test and evidence</h2>
+<p>Ask which checks are 100% and which are sampled: SPI, AOI, X-ray, ICT and functional test. Ask for the acceptance standard and sampling plan, especially for hidden joints. What data comes with each lot? How are test programs version-controlled? For a new product, ask for a first-article inspection report and a clear path for your feedback. On deliveries, ask for the CoC, test summary and traceability record.</p>
+</section><section class="article-section" id="section-4">
+<h2>The 12 questions</h2>
+<ul>
+<li>Who reviews DFM before we commit to tooling, and what feedback will we get?</li>
+<li>Which fabrication design rules and stack-up do you recommend for this product?</li>
+<li>Which steps are actually done in-house, and which are outsourced?</li>
+<li>How do you receive, store and verify bare boards, components and laminates?</li>
+<li>How do you handle ESD, moisture-sensitive reels and solder-paste shelf life?</li>
+<li>How is the first article checked and approved before volume production?</li>
+<li>Which inspections are performed on 100% of units, and which are sampled?</li>
+<li>What acceptance class and void criteria apply to hidden joints?</li>
+<li>What electrical and functional test coverage will each board receive, and what data do we get?</li>
+<li>How can you trace one shipped board to its lot, materials, process records and test results?</li>
+<li>How do you notify us about material, process or site changes before they affect our product?</li>
+<li>If something fails in the field, what is your RMA, root-cause and corrective-action process?</li>
+</ul>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>For every claim you hear, ask for one recent, anonymised example. Evidence beats adjectives — and the quality of the follow-up tells you a lot about the partner.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="1" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">A supplier says “our quality is 100%”. Which follow-up is most useful?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>Ask for a bigger discount</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>Ask for a recent anonymised lot record showing how defects were measured, recorded and acted on</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>Ask which colour solder mask is prettiest</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>Ask them to stop testing to save time</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">Specific records show how quality is defined, measured and improved. A slogan without evidence is only a slogan.</span><span class="quiz-retry" hidden>Think about the difference between a feeling and evidence. Which option would let you see the actual quality system at work?</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Rewrite three of the twelve questions in your own words for a supplier email. Make each one specific enough that a vague answer would be obvious.</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>PCN</dt><dd>Product or process change notification: a formal notice that a part or process is changing.</dd></div><div class="term-row"><dt>RMA</dt><dd>Returned merchandise authorisation: a controlled process for returning and investigating failed goods.</dd></div><div class="term-row"><dt>CAPA</dt><dd>Corrective and preventive action for eliminating root causes and preventing recurrence.</dd></div><div class="term-row"><dt>First-article plan</dt><dd>The agreed list of dimensions, tests and documents used to approve the first production unit.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="supplier-questions" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Design and hand-off</a><a href="#section-2">Materials and process control</a><a href="#section-3">Inspection, test and evidence</a><a href="#section-4">The 12 questions</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-21-quality-documents.html"><span class="dir">← PREVIOUS LESSON</span><strong>21 · Read the paperwork</strong></a><a class="pager-link next" href="lesson-23-cost-and-volume.html"><span class="dir">NEXT LESSON →</span><strong>23 · Cost &amp; volume</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

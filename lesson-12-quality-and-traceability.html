@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>12. Quality you can trace — aihua</title>
+  <meta name="description" content="Quality is not a final inspection. It is a chain of checks, records and habits that lets a team prove what happened to a board.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-12-quality-and-traceability.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-12-quality-and-traceability.html">
+  <meta property="og:title" content="12. Quality you can trace — aihua">
+  <meta property="og:description" content="Quality is not a final inspection. It is a chain of checks, records and habits that lets a team prove what happened to a board.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="12. Quality you can trace — aihua">
+  <meta name="twitter:description" content="Quality is not a final inspection. It is a chain of checks, records and habits that lets a team prove what happened to a board.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #FF9F43;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 12</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 02 · MANUFACTURING &amp; QUALITY</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 12 OF 24</span></div>
+          <h1>Quality you can trace</h1>
+          <p class="lesson-dek">Quality is not a final inspection. It is a chain of checks, records and habits that lets a team prove what happened to a board.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">02 · HOW IT&#X27;S MADE</span>
+            <span class="meta-chip">7 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-scene">
+          <img src="assets/course/factory-aging.webp" alt="Rows of green circuit boards glowing red while powered on a burn-in rack, with a worker inspecting them." width="1200" height="1000" fetchpriority="high">
+          <figcaption>Powered boards on an aging rack. Reliability is observed under stress, not assumed from appearance. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Describe quality gates from incoming material to outgoing shipment.</li><li>Explain traceability and why lot and serial records matter.</li><li>Define yield, first-pass yield and process capability in plain English.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Quality at every gate</h2>
+<p>A manufacturing quality system places checks along the whole flow. Incoming quality control (IQC) inspects bare boards, components, date codes and documentation on arrival. Before volume production, a first-article inspection checks the first board against drawings and specifications. In-process checks include SPI, AOI, X-ray and electrical tests. Near the end, final visual inspection and outgoing quality control (OQC) check appearance, quantity, labels, packaging and documents.</p>
+<p>Each gate has a cost. IQC can stop a bad reel before it is loaded; AOI can catch a misplacement before shipment; a final functional test can catch a fault that only appears under power. A good quality plan places the cheapest effective check as early as it can reliably work.</p>
+</section><section class="article-section" id="section-2">
+<h2>Traceability: the chain of evidence</h2>
+<p>Traceability means you can follow a board back through its production records: which revision was built, which lot of laminate and solder paste was used, which line and reflow profile ran it, who inspected it, and what test data it produced. For higher-risk products, individual boards may carry serial numbers that link to test results and even component reel IDs.</p>
+<p>Without traceability, a field failure is a mystery. With it, an engineer can narrow the problem to a material lot, a machine, a shift or a process change and contain the rest of the affected stock. The records matter most precisely when something has gone wrong.</p>
+</section><section class="article-section" id="section-3">
+<h2>Yield and process capability without the jargon</h2>
+<p>Yield is the share of units that pass inspection or test. First-pass yield counts only units that pass the first time, with no rework or retest — it is a stricter, more useful signal of process health. If 100 boards start a line and 94 pass first time, first-pass yield is 94%.</p>
+<p>CpK is a statistical measure of how well a process stays inside its specification limits, relative to the spread of its output. A high CpK means the process is centred and consistent; it is not a measure of how clever the design is. When a value drifts, teams use SPC charts and corrective-action reports such as 8D to find root causes and verify that the fix worked.</p>
+</section><section class="article-section" id="section-4">
+<h2>Aging and the limits of paperwork</h2>
+<p>Some failures do not show up right after assembly. Aging or burn-in runs boards under power for a period to expose early failures. It cannot prove a product will last ten years, but it raises confidence and catches weak joints, leaking capacitors or early IC failures.</p>
+<p>No certificate or spreadsheet replaces physical understanding. Quality is strongest when records, statistics, inspection data and real engineering judgement support each other.</p>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>A certificate on the wall proves an audit happened. A traceable lot record proves what happened to your board.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="0" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">What is the difference between yield and first-pass yield?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>First-pass yield counts only units that pass without rework or retest</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>Yield is always measured only at the end of the line</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>First-pass yield ignores test data</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>There is no difference</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">First-pass yield counts only first-time passes. It tells you more about process health than a final yield that includes reworked boards.</span><span class="quiz-retry" hidden>Think about what happens to a board that fails once, is repaired and then passes. A stricter yield measure does not count it as a clean first-time success.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Ask a supplier for one anonymised lot record and its test summary. Which fields should match across both documents — part number, revision, lot, date, quantity or serial range?</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>IQC</dt><dd>Incoming quality control: checking purchased boards and components before use.</dd></div><div class="term-row"><dt>OQC</dt><dd>Outgoing quality control: checking finished goods and paperwork before shipment.</dd></div><div class="term-row"><dt>First-article inspection</dt><dd>Detailed approval of the first unit or first board of a production run.</dd></div><div class="term-row"><dt>Traceability</dt><dd>The ability to link a board to its materials, process conditions and test records.</dd></div><div class="term-row"><dt>First-pass yield</dt><dd>The percentage of units that pass all checks on first attempt without rework or retest.</dd></div><div class="term-row"><dt>CpK</dt><dd>A process-capability index comparing process spread and centring against specification limits.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="quality-and-traceability" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Quality at every gate</a><a href="#section-2">Traceability: the chain of evidence</a><a href="#section-3">Yield and process capability without the jargon</a><a href="#section-4">Aging and the limits of paperwork</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-11-inspection-tools.html"><span class="dir">← PREVIOUS LESSON</span><strong>11 · Inspection tools</strong></a><a class="pager-link next" href="lesson-13-industrial-control.html"><span class="dir">NEXT LESSON →</span><strong>13 · Industrial control</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>04. Idea → files — aihua</title>
+  <meta name="description" content="Before a factory can make anything, an idea has to become precise, machine-readable files.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-04-from-idea-to-files.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-04-from-idea-to-files.html">
+  <meta property="og:title" content="04. Idea → files — aihua">
+  <meta property="og:description" content="Before a factory can make anything, an idea has to become precise, machine-readable files.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="04. Idea → files — aihua">
+  <meta name="twitter:description" content="Before a factory can make anything, an idea has to become precise, machine-readable files.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #4BE3A3;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 04</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 01 · FOUNDATIONS</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 04 OF 24</span></div>
+          <h1>From idea to files: schematic, layout and outputs</h1>
+          <p class="lesson-dek">Before a factory can make anything, an idea has to become precise, machine-readable files.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">01 · FIRST CONTACT</span>
+            <span class="meta-chip">7 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-cutout">
+          <img src="assets/course/hd-green-board.webp" alt="A densely populated green circuit board with fine-pitch chips and many small components." width="1200" height="1000" fetchpriority="high">
+          <figcaption>Dense routing and dozens of small parts are the visible result of many layout decisions. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Distinguish a schematic from a layout.</li><li>Name the main files an assembly factory needs.</li><li>See why footprints, placement rotation and design rules matter.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Schematic: what connects to what</h2>
+<p>A schematic is a logical diagram. Symbols represent parts, lines represent electrical connections (nets), and labels give those nets names. The schematic answers “what is connected to what?” It does not need to match the physical shape of the finished board.</p>
+<p>A good schematic makes the design readable: power flows in a sensible direction, connectors are grouped, and key nets are named. Mistakes caught here are cheap to fix.</p>
+</section><section class="article-section" id="section-2">
+<h2>Layout: turning the netlist into copper</h2>
+<p>A PCB layout is where the circuit becomes physical. Each symbol is assigned a footprint — the copper pad pattern that matches the real package. The designer places parts, draws the board outline, routes copper traces, pours ground or power planes, adds vias between layers and respects keep-out zones.</p>
+<p>Layout software checks rules such as minimum trace width, spacing, drill size and copper-to-edge clearance. Those rules should come from the factory&#x27;s real capability, not from the most optimistic preset in the CAD tool. A dense board like the green example above may squeeze hundreds of nets into a small area, but every extra density step makes fabrication and inspection harder.</p>
+</section><section class="article-section" id="section-3">
+<h2>The hand-off package</h2>
+<p>A factory cannot build from a screenshot. A typical fabrication hand-off includes layer data — often Gerber or ODB++ files — plus an Excellon drill file, board outline, stack-up notes, impedance requirements and finish specification. For assembly you also need a bill of materials, a placement file and an assembly drawing:</p>
+<p>A wrong rotation in the CPL can make a perfect Gerber set assemble into a faulty board. That is why the files are checked together — and why first-article inspection exists.</p>
+<ul>
+<li>BOM (bill of materials): every part, its reference designator, value, package, approved part number and quantity.</li>
+<li>CPL / pick-and-place file: X and Y position, layer and rotation for each placed part.</li>
+<li>Assembly drawing and notes: polarity conventions, special processes, test points and any do-not-populate parts.</li>
+</ul>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>A Gerber file describes one layer. The complete order is a package: fabrication data + BOM + placement data + notes.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="2" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">Which file tells an assembly house where each component sits and how it is rotated?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>The Gerber copper layer</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>The BOM</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>The CPL / pick-and-place file</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>The Excellon drill file</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">The CPL (also called a pick-and-place or centroid file) carries position and rotation data for each placed component.</span><span class="quiz-retry" hidden>Gerber files describe layers and the drill file describes holes. Look for the file specifically built for placement position and rotation.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Explain in one sentence why a perfect Gerber set is still not enough to assemble a PCBA.</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>Schematic</dt><dd>A logical drawing of components and their electrical connections.</dd></div><div class="term-row"><dt>Footprint</dt><dd>The copper pad geometry on the PCB that matches a specific component package.</dd></div><div class="term-row"><dt>Gerber</dt><dd>A standard layer-description file used to manufacture a PCB.</dd></div><div class="term-row"><dt>BOM</dt><dd>Bill of materials: the list of parts, references, packages and quantities for assembly.</dd></div><div class="term-row"><dt>CPL</dt><dd>Component placement list: X/Y coordinates, layer and rotation for each part.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="from-idea-to-files" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Schematic: what connects to what</a><a href="#section-2">Layout: turning the netlist into copper</a><a href="#section-3">The hand-off package</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-03-reading-a-board.html"><span class="dir">← PREVIOUS LESSON</span><strong>03 · A 60-second scan</strong></a><a class="pager-link next" href="lesson-05-dfm-and-panelization.html"><span class="dir">NEXT LESSON →</span><strong>05 · DFM &amp; panels</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

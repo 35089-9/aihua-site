@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>16. Power &amp; heat — aihua</title>
+  <meta name="description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html">
+  <meta property="og:title" content="16. Power &amp; heat — aihua">
+  <meta property="og:description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="16. Power &amp; heat — aihua">
+  <meta name="twitter:description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #8DCBFF;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 16</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 03 · FIELD GUIDES</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 16 OF 24</span></div>
+          <h1>Power and thermal: where current becomes heat</h1>
+          <p class="lesson-dek">Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">03 · BOARDS BY TRADE</span>
+            <span class="meta-chip">6 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-cutout">
+          <img src="assets/course/copper-traces-back.webp" alt="The underside of a green PCB showing copper traces, plated holes and solder joints." width="1200" height="1000" fetchpriority="high">
+          <figcaption>Copper is both the conductor and a heat spreader. Width, thickness, length and vias all shape how well it does both jobs. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Explain resistive heating and why geometry matters.</li><li>Describe how copper planes, thermal vias and metal-core boards move heat.</li><li>Use derating and thermal thinking to read power-related board features.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Why high current needs copper</h2>
+<p>A copper trace has resistance: R = ρL / A, where L is length and A is cross-sectional area (width × copper thickness). Electric power lost as heat is P = I²R. Double the current and the heating roughly quadruples. That is why a trace that is fine for a status LED may be completely unsuitable for a motor.</p>
+<p>Designers increase copper thickness — often described in “ounces” per square foot — widen traces, shorten current paths and add parallel vias. Connectors and vias can be bottlenecks too, because a single narrow contact or barrel may carry more current density than the nearby copper. High-current layouts use big polygons instead of thin routed lines, and they check voltage drop as well as temperature rise.</p>
+</section><section class="article-section" id="section-2">
+<h2>Getting heat out of a small area</h2>
+<p>Heat leaves a hot component through every available path: its leads or thermal pad, the copper under it, nearby vias, the PCB material and moving air. A thermal via array under a power package is a set of small plated holes that carries heat down to a copper plane. An exposed pad soldered to a large copper region spreads heat sideways.</p>
+<p>When a fibre-glass board is not enough, a metal-core PCB (also called an insulated metal substrate) bonds the copper circuit to an aluminium base. That is common for high-power LEDs and some power stages. At board level you also see finned heatsinks, thermal interface pads and bulky inductors on industrial and audio boards — each is evidence of a heat path being planned.</p>
+<figure class="field-figure photo-cutout"><img src="assets/course/industrial-blue-board.webp" alt="A blue industrial control board with a finned heatsink, inductors and large capacitors." loading="lazy" decoding="async"><figcaption>A finned heatsink, large inductors and rows of capacitors all point to power conversion and heat management on the blue board.</figcaption></figure>
+</section><section class="article-section" id="section-3">
+<h2>Working with margins</h2>
+<p>Derating means running parts below their maximum ratings: a capacitor rated for 105°C is not automatically happy at 105°C for ten years, and a connector rated for 3 A may run warm at 2.5 A. Engineers balance voltage, current, temperature and lifetime. Hot spots are especially dangerous because heat accelerates chemical ageing in capacitors and semiconductor junctions.</p>
+<p>Thermal cycling is another stress. A board that heats and cools every day expands and contracts; solder joints, vias and large leads can crack after thousands of cycles. That is why automotive, industrial and aerospace designs add temperature cycling and thermal analysis — and why “it works on the bench” is only a small part of the story.</p>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>Before asking “will this trace carry the current?”, ask “how much will it warm up, and where will that heat go?”</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="1" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">Two copper traces have the same thickness. Which one will get hotter while carrying the same current?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>A short, wide trace</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>A long, narrow trace</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>Both will be exactly the same</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>It depends only on the solder-mask colour</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">Resistance rises with length and falls with cross-sectional area. A long, narrow trace has more resistance and therefore more I²R heating.</span><span class="quiz-retry" hidden>Think about water flowing through a hose. A longer, narrower hose has more resistance; electrical resistance behaves in the same direction.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>On the AudioScape or blue industrial board, find three features related to current or heat. For each, complete: “This helps with ___ because ___.”</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>Copper weight</dt><dd>A measure of copper thickness, commonly ounces per square foot; more copper can carry more current.</dd></div><div class="term-row"><dt>I²R loss</dt><dd>Resistive power loss in a conductor, equal to current squared times resistance.</dd></div><div class="term-row"><dt>Thermal via</dt><dd>A plated hole used to conduct heat between copper layers or to a heatsink.</dd></div><div class="term-row"><dt>Metal-core PCB</dt><dd>A board built on a metal base, usually aluminium, to spread heat efficiently.</dd></div><div class="term-row"><dt>Thermal cycling</dt><dd>Repeated heating and cooling that stresses materials and solder joints.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="power-and-thermal" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Why high current needs copper</a><a href="#section-2">Getting heat out of a small area</a><a href="#section-3">Working with margins</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-15-consumer-audio.html"><span class="dir">← PREVIOUS LESSON</span><strong>15 · Consumer audio</strong></a><a class="pager-link next" href="lesson-17-rigid-flex-hdi.html"><span class="dir">NEXT LESSON →</span><strong>17 · Rigid-flex &amp; HDI</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

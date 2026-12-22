@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>Inside the factory — aihua</title>
+  <meta name="description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/factory.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/factory.html">
+  <meta property="og:title" content="Inside the factory — aihua">
+  <meta property="og:description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inside the factory — aihua">
+  <meta name="twitter:description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html" aria-current="page">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Inside the factory</span></nav>
+      <header class="factory-intro">
+        <div>
+          <div class="section-kicker">FACTORY WALKTHROUGH <em>8 STOPS</em></div>
+          <h1>Inside the factory:<br><em>follow the board, not the brochure.</em></h1>
+          <p class="page-lede">A PCB order is a relay of people, machines and records. This visual tour follows it from incoming material to the shipping box, using real photographs from the supplied Huaxing PCBA material pack. At each stop, ask a version of the same question: what could go wrong here, and what evidence shows it did not?</p>
+        </div>
+        <div class="factory-facts" aria-label="Factory walkthrough facts">
+          <div class="factory-fact"><strong>08</strong><span>stops on the floor</span></div>
+          <div class="factory-fact"><strong>05</strong><span>lessons to go deeper</span></div>
+          <div class="factory-fact"><strong>01</strong><span>habit: ask for evidence</span></div>
+          <div class="factory-fact"><strong>00</strong><span>claims taken on trust</span></div>
+        </div>
+      </header>
+      <article class="station" id="stop-1">
+          <figure class="station-media">
+            <img src="assets/course/iqc-station.webp" alt="Incoming quality-control station with inspectors at a lit bench, computer and paper records." loading="lazy" decoding="async">
+            <figcaption>An incoming-quality inspection area. Materials are checked before they become part of an order. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 01 · BEFORE THE LINE</div>
+            <h2>Incoming checks &amp; material prep</h2>
+            <p>Before a single board is printed, bare PCBs, components, solder paste and laminates have to arrive, be counted and verified. Incoming quality control checks part numbers, quantities, packaging, date codes and paperwork. Kitting then gathers everything an order needs so the line is not stopped by a missing reel.</p><p>This is also where ESD and moisture controls begin. Sensitive parts live in shielded packaging; moisture-sensitive reels go into dry storage or are baked according to their MSL rating. Checking early is cheaper than discovering a wrong part after reflow.</p>
+            <p class="station-note">Ask what is checked at receiving — and what evidence travels with the lot.</p>
+          </div>
+        </article><article class="station" id="stop-2">
+          <figure class="station-media">
+            <img src="assets/course/factory-print-stencil.webp" alt="Close view inside a solder paste printer, with squeegee hardware above a stencil and PCB." loading="lazy" decoding="async">
+            <figcaption>Inside a paste printer. A squeegee forces solder paste through laser-cut stencil openings. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 02 · THE FIRST LAYER OF THE JOINT</div>
+            <h2>Printing solder paste</h2>
+            <p>A squeegee spreads solder paste across a stainless-steel stencil whose openings align with the pads below. As the stencil lifts, measured deposits of paste stay on each pad. The deposit has to be in the right place, with the right volume, before any component is placed.</p><p>Immediately afterwards, a 3D SPI system measures paste height, area, volume and offset. Printing is still a wet, reversible step: a bad print can be cleaned and redone without scrapping components.</p>
+            <p class="station-note">SPI is the gate between printing and placement. It measures the process before the board is committed.</p>
+          </div>
+        </article><article class="station" id="stop-3">
+          <figure class="station-media">
+            <img src="assets/course/factory-pick-place.webp" alt="Yamaha YS24 pick-and-place machines with many feeder reels and component tape carts." loading="lazy" decoding="async">
+            <figcaption>A Yamaha placement line with feeder carts. Vacuum nozzles lift parts from reels and place them on paste. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 03 · SPEED MEETS PRECISION</div>
+            <h2>Placing the components</h2>
+            <p>Pick-and-place machines use vacuum nozzles to lift components from feeders and set them onto the printed pads. Vision systems align packages and board fiducials, while a program controls position and rotation for each reference designator. Modern lines place tens of thousands of parts per hour.</p><p>The hard part is reliability at tiny scale. A chip capacitor smaller than a grain of rice can tombstone or shift; a connector can be one pin off; an IC can be rotated. Feeder setup, part verification and first-article checks reduce those risks before a whole lot is built.</p>
+            <p class="station-note">Parts are placed, not soldered yet. The paste only holds them in position for reflow.</p>
+          </div>
+        </article><article class="station" id="stop-4">
+          <figure class="station-media">
+            <img src="assets/course/factory-reflow.webp" alt="A reflow oven on a production floor with a control monitor showing multiple temperature zones." loading="lazy" decoding="async">
+            <figcaption>A reflow oven and its zone-control screen. The temperature profile is chosen for the assembly. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 04 · THE JOINT IS BORN</div>
+            <h2>Reflow: heat turns paste into solder</h2>
+            <p>The populated board passes through a reflow oven with several heated zones. A typical profile preheats gently, soaks to activate flux and equalise temperature, raises the alloy above its melting point to wet the pads, then cools in a controlled way. Cooling rate affects the grain structure and appearance of the joint.</p><p>The profile is not one universal curve. Board thickness, copper weight, component mix and solder paste all shift how heat moves through the assembly. Too little heat leaves cold joints; too much or too long can damage packages, cause voiding or warp the board.</p>
+            <p class="station-note">A reflow profile is a recipe for a specific assembly — and it gets recorded and verified.</p>
+          </div>
+        </article><article class="station" id="stop-5">
+          <figure class="station-media">
+            <img src="assets/course/factory-aoi.webp" alt="A worker seated in front of an AOI machine whose screen shows a magnified view of circuit boards." loading="lazy" decoding="async">
+            <figcaption>An operator at an automated optical inspection station. The camera system compares boards against programmed criteria. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 05 · EVERY BOARD GETS A CHECK-UP</div>
+            <h2>Optical inspection</h2>
+            <p>Automated optical inspection uses cameras and controlled lighting to examine the board after reflow. Software looks for missing or misaligned parts, wrong rotation, polarity errors, solder bridges, insufficient or excess solder, tombstoning and other visible defects. Operators review flagged images and feed findings back to the process.</p><p>AOI is fast and repetitive, but it only sees surfaces. A hidden joint beneath a BGA or QFN is out of view. Lighting, programming and false-call management decide whether AOI earns its place on a line.</p>
+            <p class="station-note">AOI is a strong filter, not a proof of perfection. Ask what it is programmed to catch.</p>
+          </div>
+        </article><article class="station" id="stop-6">
+          <figure class="station-media">
+            <img src="assets/course/factory-xray.webp" alt="An X-ray inspection machine with a monitor and keyboard in a metrology room." loading="lazy" decoding="async">
+            <figcaption>An X-ray inspection system. It is used for hidden solder joints such as BGAs and bottom-terminated packages. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 06 · SEEING THROUGH THE BODY</div>
+            <h2>X-ray: checking under the package</h2>
+            <p>X-ray inspection passes radiation through a finished assembly. Dense metal blocks more of it than plastic or air, so solder balls, pads and hidden leads appear in a shadow image. Engineers use it to look for bridged or missing balls, poor alignment and internal voids under area-array components.</p><p>Voids are not automatically rejects. A void acceptance limit depends on the workmanship class, product requirements and thermal path. The useful questions are which joints are sampled, what the criteria are and what action follows when an X-ray image fails.</p>
+            <p class="station-note">Hidden joints need a different pair of eyes. X-ray complements AOI; it does not replace it.</p>
+          </div>
+        </article><article class="station" id="stop-7">
+          <figure class="station-media">
+            <img src="assets/course/factory-ict-test.webp" alt="Workers at long benches performing assembly and testing with fixtures, monitors and red mats." loading="lazy" decoding="async">
+            <figcaption>Assembly and test benches. Through-hole parts, cables and test fixtures often finish what the SMT line started. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 07 · FROM JOINTS TO SIGNAL</div>
+            <h2>Assembly and electrical test</h2>
+            <p>After reflow and inspection, boards with through-hole parts move to insertion and soldering: wave, selective or hand soldering depending on the mix. Some products add press-fit connectors, cables, shields or a full enclosure. A flying-probe or bed-of-nails ICT checks for opens, shorts and component values; a functional test then powers the board and exercises its outputs.</p><p>Electrical test is not just a final gate. Test points, boundary-scan chains and fixture access should be designed early, because a board that cannot be reached by probes becomes expensive to verify.</p>
+            <p class="station-note">A board can pass every visual check and still fail when powered. Test strategy closes that gap.</p>
+          </div>
+        </article><article class="station" id="stop-8">
+          <figure class="station-media">
+            <img src="assets/course/factory-aging.webp" alt="Aging racks carrying powered circuit boards with glowing LEDs while a worker inspects them." loading="lazy" decoding="async">
+            <figcaption>Powered boards on an aging rack. Burn-in can expose early failures before a product ships. Photo: supplied material pack.</figcaption>
+          </figure>
+          <div class="station-copy">
+            <div class="station-kicker">STATION 08 · PROOF BEFORE THE BOX</div>
+            <h2>Aging, final check and shipment</h2>
+            <p>Some products spend hours under power in an aging or burn-in area. Temperature, load or repeated power cycles accelerate weaknesses so early failures appear in the factory rather than in a customer&#x27;s hands. Afterward, outgoing quality checks confirm quantity, labels, revision, packaging, accessories and documents.</p><p>The shipment is more than a box. It should carry the correct lot and revision, a certificate of conformance where required, and any test data agreed in the order. Traceability links those records to what was actually built.</p>
+            <p class="station-note">Ask how a serial number or lot code leads back to materials, process settings and test results.</p>
+          </div>
+        </article>
+      <aside class="factory-caveat">
+        <div>
+          <h2>A photo is not a certificate.</h2>
+          <p>Factory images show equipment and activity at a moment in time. They cannot prove who made your exact board, which lot of laminate was used or whether the solder-joint criteria were met. For that, ask for the drawing, first-article report, CoC, test results and traceability record — and check the scope and site behind any certificate.</p>
+        </div>
+        <div>
+          <a class="text-link" href="lesson-21-quality-documents.html">Read the paperwork <span aria-hidden="true">→</span></a><br><br>
+          <a class="text-link" href="lesson-22-supplier-questions.html">12 questions for a partner <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

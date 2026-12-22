@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>11. Inspection tools — aihua</title>
+  <meta name="description" content="A board that looks fine can still fail. Each inspection tool answers a different question — and none of them sees everything.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-11-inspection-tools.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-11-inspection-tools.html">
+  <meta property="og:title" content="11. Inspection tools — aihua">
+  <meta property="og:description" content="A board that looks fine can still fail. Each inspection tool answers a different question — and none of them sees everything.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="11. Inspection tools — aihua">
+  <meta name="twitter:description" content="A board that looks fine can still fail. Each inspection tool answers a different question — and none of them sees everything.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #FF9F43;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 11</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 02 · MANUFACTURING &amp; QUALITY</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 11 OF 24</span></div>
+          <h1>SPI, AOI, X-ray, ICT and FCT</h1>
+          <p class="lesson-dek">A board that looks fine can still fail. Each inspection tool answers a different question — and none of them sees everything.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">02 · HOW IT&#X27;S MADE</span>
+            <span class="meta-chip">7 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-scene">
+          <img src="assets/course/factory-aoi.webp" alt="An operator seated at an AOI machine, looking at a magnified image of circuit boards on its screen." width="1200" height="1000" fetchpriority="high">
+          <figcaption>A technician at an automated optical inspection (AOI) station. Cameras compare boards with programmed criteria. Photo: supplied material pack.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Distinguish SPI, AOI, X-ray, ICT and FCT by stage and purpose.</li><li>Match common defects to the inspection method most likely to catch them.</li><li>Understand why overlapping checks exist rather than one “perfect” test.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Before the joint exists: SPI</h2>
+<p>Solder Paste Inspection happens immediately after stencil printing. A 3D SPI system measures the paste deposit on each pad: volume, height, area and position. It can flag insufficient paste, excessive paste, smearing or misregistration before any component is placed. Cleaning a bad print and reprinting is cheap compared with reworking a reflowed assembly.</p>
+<p>SPI is not a check of the final solder joint — there is no joint yet. It checks whether the process is set up correctly for the next step.</p>
+</section><section class="article-section" id="section-2">
+<h2>On the surface: AOI</h2>
+<p>Automated Optical Inspection uses cameras and lighting to compare the assembled board against a program and reference images. After reflow, AOI commonly checks component presence, offset, rotation and polarity, plus visible soldering faults such as bridges, insufficient solder, excess solder, tombstoning or missing parts. It may run before or after through-hole assembly as well.</p>
+<p>AOI is fast and can cover every board, but it only sees the surface. A joint under a BGA body or inside a QFN thermal pad is hidden from the camera&#x27;s line of sight. Libraries, lighting angles and false-call rates need active engineering — AOI is a tool, not a guarantee.</p>
+</section><section class="article-section" id="section-3">
+<h2>Under the package: X-ray</h2>
+<p>X-ray inspection passes radiation through the assembly. Dense metal — solder, copper, package leads — absorbs more than plastic or air, creating a shadow image. It is used to inspect hidden joints under BGAs, QFNs, bottom-terminated components and shielded assemblies: solder bridges, missing balls, ball shape, alignment and voids.</p>
+<p>Different X-ray systems offer 2D, angled or computed-tomography-style views. Sampling frequency depends on the product&#x27;s risk and customer requirements. Voids are not automatically a failure; acceptance limits must come from the relevant workmanship standard and the product&#x27;s thermal/mechanical needs.</p>
+</section><section class="article-section" id="section-4">
+<h2>Electric and functional: ICT, FCT and flying probe</h2>
+<p>In-circuit test (ICT) uses a bed-of-nails fixture or a flying-probe machine to contact test pads and measure opens, shorts, resistance, capacitance, diode polarity and basic IC connections. Flying probe needs no dedicated fixture, which suits prototypes; a fixture tests many points quickly in volume.</p>
+<p>Functional test (FCT) powers the board and checks behaviour: does the output respond, does the radio transmit, does the firmware boot? A board can pass ICT and still fail FCT because a connector, firmware setting or analogue parameter is wrong. Boundary scan and optical/X-ray methods fill further gaps. The right test mix depends on complexity, volume and the cost of an escaped defect.</p>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>No single tool sees everything. Quality comes from overlapping checks placed where each one can actually see the risk.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="2" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">Which tool is specifically designed to find a solder bridge hidden underneath a BGA package?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>SPI</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>AOI</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>X-ray</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>FCT</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">X-ray can penetrate the package to show hidden joints. SPI checks paste before placement, AOI sees surfaces, and FCT checks powered behaviour rather than directly imaging the joint.</span><span class="quiz-retry" hidden>Remember what each tool can physically reach. Only one of these can look through the package body.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>A board passes SPI, AOI and ICT, but fails only when its power output is loaded. Which test stage would you reach for next, and what would you ask the test engineer to vary?</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>SPI</dt><dd>Solder Paste Inspection: checks paste deposits after printing, before placement.</dd></div><div class="term-row"><dt>AOI</dt><dd>Automated Optical Inspection: camera-based checking of visible features and joints.</dd></div><div class="term-row"><dt>X-ray inspection</dt><dd>Uses penetrating radiation to view hidden solder joints and internal structures.</dd></div><div class="term-row"><dt>ICT</dt><dd>In-circuit test: electrical measurement of nets and components through test pads or a fixture.</dd></div><div class="term-row"><dt>FCT</dt><dd>Functional test: powering and exercising a board to verify its intended behaviour.</dd></div><div class="term-row"><dt>Flying probe</dt><dd>A fixtureless electrical tester that moves probes to pads; flexible for prototypes.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="inspection-tools" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Before the joint exists: SPI</a><a href="#section-2">On the surface: AOI</a><a href="#section-3">Under the package: X-ray</a><a href="#section-4">Electric and functional: ICT, FCT and flying probe</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-10-through-hole-and-coatings.html"><span class="dir">← PREVIOUS LESSON</span><strong>10 · THT &amp; coatings</strong></a><a class="pager-link next" href="lesson-12-quality-and-traceability.html"><span class="dir">NEXT LESSON →</span><strong>12 · Quality you can trace</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>24. Capstone — aihua</title>
+  <meta name="description" content="Now put it together. Pick one board from the pack, write its field note, and explain it to someone who has never opened an electronics textbook.">
+  <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-24-capstone-read-a-board.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aihua">
+  <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-24-capstone-read-a-board.html">
+  <meta property="og:title" content="24. Capstone — aihua">
+  <meta property="og:description" content="Now put it together. Pick one board from the pack, write its field note, and explain it to someone who has never opened an electronics textbook.">
+  <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="24. Capstone — aihua">
+  <meta name="twitter:description" content="Now put it together. Pick one board from the pack, write its field note, and explain it to someone who has never opened an electronics textbook.">
+  <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./learn.css">
+</head>
+<body class="subpage lesson-page" style="--track-accent: #FFD36E;">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="aihua — home">
+        <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">PCB STARTER LAB</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="courses.html" aria-current="page">Lessons</a>
+        <a href="index.html#board">Board lab</a>
+        <a href="boards.html">Board atlas</a>
+        <a href="factory.html">Factory</a>
+        <a href="glossary.html">Glossary</a>
+      </nav>
+
+      <a class="header-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+        <span data-continue-label>Start Lesson 01</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage-main">
+    <div class="learn-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 24</span></nav>
+
+      <header class="lesson-header">
+        <div class="lesson-head-copy">
+          <div class="lesson-kicker"><span>TRACK 04 · PEOPLE, PROOF &amp; QUESTIONS</span><span class="sep" aria-hidden="true">/</span><span class="of">LESSON 24 OF 24</span></div>
+          <h1>Capstone: read a board, tell its story</h1>
+          <p class="lesson-dek">Now put it together. Pick one board from the pack, write its field note, and explain it to someone who has never opened an electronics textbook.</p>
+          <div class="lesson-meta-row">
+            <span class="meta-chip accent">04 · INSIDE THE FACTORY</span>
+            <span class="meta-chip">8 MIN READ</span>
+            <span class="meta-chip">BEGINNER FRIENDLY</span>
+          </div>
+        </div>
+        <figure class="lesson-hero-media photo-cutout">
+          <img src="assets/board-a64-1400.webp" alt="The Allwinner A64 development board, seen from above." width="1200" height="1000" fetchpriority="high">
+          <figcaption>Your final subject can be this A64 board or any example from the Board Atlas. The method matters more than the board.</figcaption>
+        </figure>
+      </header>
+
+      <div class="lesson-layout">
+        <article class="lesson-article">
+          <section class="objectives" aria-labelledby="lesson-objectives">
+            <h2 id="lesson-objectives">What you'll learn</h2>
+            <ul><li>Run the complete board-reading routine on one board.</li><li>Connect visible design features to fabrication, assembly and test choices.</li><li>Explain a board clearly in 60 seconds, with honest uncertainty.</li></ul>
+          </section>
+
+          <section class="article-section" id="section-1">
+<h2>Choose a board and gather clues</h2>
+<p>Choose any board from the Board Atlas, the A64 development board, or a real board you can inspect. Make a list with four headings: visible features, likely role, build clues and open questions. Visible features are connectors, large chips, switch-mode power parts, repeated channels, heatsinks, large capacitors, jumpers and test points. Build clues include rigid or flexible construction, fine-pitch routing, silkscreen density and finish colour.</p>
+<p>For example, on the A64 board you can see a DC jack, a coin-cell holder, an RJ45 cage, card slot, audio/video connectors and pin headers. That supports “development board”. The board&#x27;s density suggests it needs more than a two-layer hobby process, but you cannot claim an exact layer count or stack-up from a top-view photo.</p>
+</section><section class="article-section" id="section-2">
+<h2>Connect it to the factory</h2>
+<p>Give your board a plausible manufacturing story. Would it start as a rigid multilayer board? Is there evidence of HDI or rigid-flex? Which components would need through-hole or selective soldering, if any? Which joints would AOI see, and which would need X-ray? What would you put in an FCT program? Make clear that this is an evidence-based hypothesis, not a build sheet.</p>
+<p>Then identify the three questions you would ask a supplier before ordering. For a dense board they might concern fine-pitch stencil and X-ray coverage; for an audio board, grounding and output testing; for a low-volume prototype, NPI lead time and test access.</p>
+</section><section class="article-section" id="section-3">
+<h2>Deliver a field note</h2>
+<p>Write 150–250 words using this template:</p>
+<ul>
+<li>Board and likely role: what it is and where it might be used.</li>
+<li>What I can see: connectors, main ICs, power and heat clues, repeated blocks.</li>
+<li>What I think it means: two or three evidence-linked hypotheses.</li>
+<li>How it might be built and tested: assembly processes, inspection and test steps.</li>
+<li>What I still don&#x27;t know: three concrete questions or missing documents.</li>
+</ul>
+</section><section class="article-section" id="section-4">
+<h2>Graduation checklist</h2>
+<p>If you can do the following, you have a solid board-reading foundation:</p>
+<ul>
+<li>Distinguish a PCB from a PCBA and explain what changes in ordering and inspection.</li>
+<li>Point to at least five major blocks on a board without reading a datasheet first.</li>
+<li>Describe how a bare multilayer PCB is fabricated and how SMT parts are assembled.</li>
+<li>Choose between SPI, AOI, X-ray, ICT and FCT for a given risk.</li>
+<li>Explain why industrial, IoT and audio boards look different — and ask sharper supplier questions.</li>
+</ul>
+</section>
+
+          <aside class="lesson-note">
+            <span>KEY IDEA</span>
+            <p>The goal is not to know everything about a board. The goal is to know what you are looking at, what you still don&#x27;t know and the next question to ask.</p>
+          </aside>
+
+          <section class="check-card" id="quick-check" data-answer="1" aria-labelledby="check-title">
+            <div class="check-kicker">QUICK CHECK</div>
+            <h2 id="check-title">What makes a strong field note?</h2>
+            <div class="check-options" role="group" aria-label="Answer choices: A, B, C, D">
+              <button class="check-option" type="button" data-option="0"><span class="letter" aria-hidden="true">A</span><span>It lists every chip part number as fact, even when unreadable</span></button><button class="check-option" type="button" data-option="1"><span class="letter" aria-hidden="true">B</span><span>It separates visible observations, reasoned hypotheses and open questions</span></button><button class="check-option" type="button" data-option="2"><span class="letter" aria-hidden="true">C</span><span>It avoids mentioning uncertainty</span></button><button class="check-option" type="button" data-option="3"><span class="letter" aria-hidden="true">D</span><span>It copies the marketing brochure wording</span></button>
+            </div>
+            <div class="check-feedback" role="status" aria-live="polite" hidden><span class="quiz-success">A strong field note is honest about evidence. Observations, hypotheses and questions are separated so another person can test the reasoning.</span><span class="quiz-retry" hidden>Think about what would help a colleague pick up your note and continue investigating without being misled.</span></div>
+          </section>
+
+          <div class="lesson-task">
+            <span>TRY THIS</span>
+            <p>Finish and keep your field note. Show it to a friend or mentor and ask them to challenge one hypothesis. Then open the Board Atlas and compare your note with a second board.</p>
+          </div>
+
+          <section class="lesson-terms" id="key-terms" aria-labelledby="terms-title">
+            <h2 id="terms-title">Key terms</h2>
+            <dl class="term-list"><div class="term-row"><dt>Field note</dt><dd>A short structured record of observations, hypotheses and open questions.</dd></div><div class="term-row"><dt>Design intent</dt><dd>The job the designer meant the circuit to do; it must be inferred from evidence unless documented.</dd></div><div class="term-row"><dt>Trade-off</dt><dd>A design choice that improves one property while accepting a cost elsewhere.</dd></div><div class="term-row"><dt>First-article inspection</dt><dd>Detailed verification of the first unit against requirements; the factory-side counterpart of your field note.</dd></div></dl>
+          </section>
+        </article>
+
+        <aside class="lesson-aside" aria-label="Lesson tools">
+          <div class="side-card">
+            <div class="side-label">Your progress</div>
+            <button class="complete-btn" type="button" data-complete-lesson="capstone-read-a-board" aria-pressed="false">Mark as complete</button>
+            <p class="side-note" data-complete-note>Saved only in this browser. No account needed.</p>
+          </div>
+          <nav class="on-this-page" aria-label="On this page">
+            <div class="side-label">On this page</div>
+            <a href="#section-1">Choose a board and gather clues</a><a href="#section-2">Connect it to the factory</a><a href="#section-3">Deliver a field note</a><a href="#section-4">Graduation checklist</a><a href="#quick-check">Quick check</a><a href="#key-terms">Key terms</a>
+          </nav>
+          <p class="side-credit">Course notes are written for beginners. Photos come from the supplied Huaxing PCBA material pack. Verify product-specific specifications in the real datasheet or drawing.</p>
+        </aside>
+      </div>
+
+      <nav class="lesson-pager" aria-label="Lesson navigation">
+        <a class="pager-link prev" href="lesson-23-cost-and-volume.html"><span class="dir">← PREVIOUS LESSON</span><strong>23 · Cost &amp; volume</strong></a><a class="pager-link next" href="courses.html"><span class="dir">COURSE COMPLETE →</span><strong>Back to the course library</strong></a>
+      </nav>
+      <a class="back-to-library" href="courses.html">← Back to the course library</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+          <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">PCB STARTER LAB</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <a class="footer-cta" href="lesson-01-pcb-vs-pcba.html" data-continue-link>
+          <span data-continue-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="courses.html">Course library</a>
+          <a href="boards.html">Board atlas</a>
+          <a href="factory.html">Inside the factory</a>
+          <a href="glossary.html">Glossary</a>
+        </nav>
+        <span>Board &amp; factory photos: supplied Huaxing PCBA material pack.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./curriculum.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
