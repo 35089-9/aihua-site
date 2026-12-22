@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B1218">
+  <title>aihua — Learn to read a board first</title>
+  <meta name="description" content="A zero-jargon PCB / PCBA starter course. Follow one real A64 development board from bare PCB to final test — six short lessons, about 35 minutes, no experience needed.">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-glow-line" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="aihua — back to top">
+        <img class="brand-icon" src="./assets/aihua-icon.png" width="52" height="52" alt="">
+        <span class="brand-copy">
+          <span class="brand-name">aihua</span>
+          <span class="brand-domain">AIHUA.COM <span class="brand-extra">· PCB STARTER LAB</span></span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#lessons">Lessons</a>
+        <a href="#board">Board lab</a>
+      </nav>
+
+      <button class="header-cta" type="button" data-open-next>
+        <span class="cta-long" data-header-long>Start Lesson 01</span>
+        <span class="cta-short" data-header-short aria-hidden="true">Start</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="factory-panel" aria-hidden="true"></div>
+      <div class="ambient-grid" aria-hidden="true"></div>
+      <div class="ambient-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>NEWCOMER PATH / 00 <em>PCB · PCBA STARTER COURSE</em></div>
+          <h1 id="hero-title">
+            <span class="line">Don't memorize</span>
+            <span class="line">specs. Learn to</span>
+            <span class="line"><span class="green">read a board</span><span class="stop">.</span></span>
+          </h1>
+          <p class="lead">Follow <strong>one real circuit board</strong> from bare PCB to final test — and see how the electronics around you actually get made.</p>
+          <div class="hero-actions">
+            <button class="btn btn-neon" type="button" data-open-next>
+              <span data-start-label>Start Lesson 01</span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn-ghost" href="#board">
+              Explore the board
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+          <div class="readout" aria-label="Course at a glance">
+            <div class="metric"><span class="m-num">06</span><span class="m-label">short lessons</span></div>
+            <div class="metric"><span class="m-num">35</span><span class="m-label">minutes</span></div>
+            <div class="metric"><span class="m-num">00</span><span class="m-label">experience needed</span></div>
+          </div>
+        </div>
+
+        <div class="hud-shell" id="board">
+          <div class="hud" role="group" aria-label="Interactive board lab: Allwinner A64 development board">
+            <svg class="radar" viewBox="0 0 660 660" fill="none" aria-hidden="true">
+              <circle cx="330" cy="330" r="319" stroke="#4BE3A3" stroke-opacity=".17" stroke-width="1"/>
+              <circle cx="330" cy="330" r="273" stroke="#4BE3A3" stroke-opacity=".19" stroke-width="1" stroke-dasharray="2 9"/>
+              <circle cx="330" cy="330" r="306" stroke="#FF9F43" stroke-opacity=".18" stroke-width="1" stroke-dasharray="1 21"/>
+              <path d="M330 4v34M330 622v34M4 330h35M621 330h35" stroke="#4BE3A3" stroke-opacity=".45" stroke-width="1.2"/>
+              <path d="M9 320v20M651 320v20M320 9h20M320 651h20" stroke="#4BE3A3" stroke-opacity=".44" stroke-width="1.2"/>
+              <g stroke="#4BE3A3" stroke-opacity=".26" stroke-width="1">
+                <path d="M29 330h23M46 330h7M330 29v23M330 46v7"/>
+                <path d="M49 136l19-10M125 61l-8 19M611 524l-19 10M535 599l8-19" stroke="#FF9F43" stroke-opacity=".35"/>
+              </g>
+              <g fill="#4BE3A3" fill-opacity=".45">
+                <circle cx="330" cy="11" r="1.5"/><circle cx="649" cy="330" r="1.5"/><circle cx="330" cy="649" r="1.5"/><circle cx="11" cy="330" r="1.5"/>
+              </g>
+            </svg>
+
+            <div class="hud-meta">
+              <span><b>SUBJECT /</b> ALLWINNER A64</span>
+              <span class="hud-meta-right">SCAN 01 · TOP VIEW</span>
+            </div>
+
+            <div class="board-hud">
+              <span class="scanline" aria-hidden="true"></span>
+              <img
+                class="board-img"
+                src="./assets/board-a64-1400.webp"
+                srcset="./assets/board-a64-800.webp 800w, ./assets/board-a64-1400.webp 1400w"
+                sizes="(max-width: 720px) 88vw, 580px"
+                width="1400" height="1354"
+                alt="Top view of a blue Allwinner A64 development board"
+                draggable="false">
+
+              <svg class="callouts" viewBox="0 0 580 561" fill="none" aria-hidden="true">
+                <g stroke="#FF9F43" stroke-opacity=".8" stroke-width="1.25" stroke-linejoin="round">
+                  <path d="M397 347H445V240H485"/>
+                </g>
+                <g stroke="#4BE3A3" stroke-opacity=".68" stroke-width="1.25" stroke-linejoin="round">
+                  <path d="M356 478H410V463H433"/>
+                  <path d="M61 243V196"/>
+                  <path d="M531 302V341H470"/>
+                </g>
+              </svg>
+
+              <button class="hpin hot" type="button" data-part="soc" data-num="01" style="--x:68.5%;--y:61.9%" aria-label="01 Main SoC — inspect this part" aria-pressed="false"></button>
+              <button class="hpin" type="button" data-part="memory" data-num="02" style="--x:61.4%;--y:85.2%" aria-label="02 Memory chips — inspect this part" aria-pressed="false"></button>
+              <button class="hpin" type="button" data-part="rj45" data-num="03" style="--x:10.5%;--y:43.3%" aria-label="03 RJ45 Ethernet — inspect this part" aria-pressed="false"></button>
+              <button class="hpin" type="button" data-part="microsd" data-num="04" style="--x:91.5%;--y:53.8%" aria-label="04 MicroSD slot — inspect this part" aria-pressed="false"></button>
+
+              <div class="hud-label hl01 hot" data-callout="soc"><span class="hn">01 /</span>Main SoC</div>
+              <div class="hud-label hl02" data-callout="memory"><span class="hn">02 /</span>Memory chips</div>
+              <div class="hud-label hl03" data-callout="rj45"><span class="hn">03 /</span>RJ45 Ethernet</div>
+              <div class="hud-label hl04" data-callout="microsd"><span class="hn">04 /</span>MicroSD slot</div>
+            </div>
+
+            <div class="hud-status" aria-live="polite">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="hud-readout">REAL BOARD · REAL FACTORY</span>
+              <span class="hud-count" id="hud-count">04 NODES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="route-section" id="lessons" aria-labelledby="route-title">
+      <div class="container">
+        <div class="route-head">
+          <div class="route-lead">
+            <div class="route-kicker">LEARNING ROUTE / 06 STEPS</div>
+            <h2 id="route-title">Six small steps. One board you can <span>read</span>.</h2>
+          </div>
+          <div class="route-meta">
+            <span class="progress-pill" id="progress-label">0 of 6 done</span>
+            <span class="route-hint">Open any lesson to take a peek</span>
+          </div>
+        </div>
+
+        <div class="rail" aria-label="Six lessons in the aihua starter course">
+          <button class="node is-current" type="button" data-lesson="1">
+            <span class="node-head"><span class="node-dot">01</span><span class="node-time">04 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">PCB vs PCBA</span>
+            <span class="node-desc">What's the difference?</span>
+            <span class="sr-only node-status"></span>
+          </button>
+          <button class="node" type="button" data-lesson="2">
+            <span class="node-head"><span class="node-dot">02</span><span class="node-time">06 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">Meet the board</span>
+            <span class="node-desc">Chips, ports &amp; power</span>
+            <span class="sr-only node-status"></span>
+          </button>
+          <button class="node" type="button" data-lesson="3">
+            <span class="node-head"><span class="node-dot">03</span><span class="node-time">05 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">A PCB is born</span>
+            <span class="node-desc">From files to bare board</span>
+            <span class="sr-only node-status"></span>
+          </button>
+          <button class="node" type="button" data-lesson="4">
+            <span class="node-head"><span class="node-dot">04</span><span class="node-time">08 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">SMT in 3 steps</span>
+            <span class="node-desc">Paste, place, reflow</span>
+            <span class="sr-only node-status"></span>
+          </button>
+          <button class="node" type="button" data-lesson="5">
+            <span class="node-head"><span class="node-dot">05</span><span class="node-time">07 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">Play inspector</span>
+            <span class="node-desc">AOI, X-ray &amp; a quick quiz</span>
+            <span class="sr-only node-status"></span>
+          </button>
+          <button class="node" type="button" data-lesson="6">
+            <span class="node-head"><span class="node-dot">06</span><span class="node-time">05 MIN</span><span class="node-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg></span></span>
+            <span class="node-title">Boards at work</span>
+            <span class="node-desc">Industrial, IoT &amp; consumer</span>
+            <span class="sr-only node-status"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#top" aria-label="aihua — back to top">
+          <img class="brand-icon" src="./assets/aihua-icon.png" width="52" height="52" alt="">
+          <span class="brand-copy">
+            <span class="brand-name">aihua</span>
+            <span class="brand-domain">AIHUA.COM</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Learn to read a board first.</p>
+        <button class="footer-cta" type="button" data-open-next>
+          <span data-start-label>Start Lesson 01</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </button>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AIHUA.COM · PCB / PCBA Starter Lab</span>
+        <span>Real A64 development board · real factory photography</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lesson-dialog" id="lesson-dialog" aria-labelledby="lesson-dialog-title">
+    <div class="dialog-top">
+      <div class="dialog-topline">
+        <span class="dialog-eyebrow" id="dialog-eyebrow">LESSON 01 / 4 MIN</span>
+        <span class="dialog-step" id="dialog-step">01 / 06</span>
+      </div>
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close lesson">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <h2 id="lesson-dialog-title">First things first: PCB is not PCBA</h2>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-summary" id="dialog-summary"></p>
+      <h3 class="dialog-subhead">What you'll take away</h3>
+      <ul class="dialog-points" id="dialog-points"></ul>
+    </div>
+    <div class="dialog-footer">
+      <button class="btn-dialog btn-dialog-quiet" id="dialog-later" type="button">Not now</button>
+      <button class="btn-dialog btn-dialog-primary" id="dialog-complete" type="button">Mark as done &amp; continue <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
