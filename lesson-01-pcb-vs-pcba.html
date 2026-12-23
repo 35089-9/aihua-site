@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>01. PCB vs PCBA — aihua</title>
-  <meta name="description" content="One is a bare board. The other is a finished assembly. The difference sounds small — until you need to order, inspect or talk about one.">
+  <title>PCB vs PCBA: What's the Difference? | aihua Lesson 01</title>
+  <meta name="description" content="PCB is the bare board; PCBA is the board with parts soldered on. See the 4 features that prove which one you hold — solder mask, silkscreen, pads, vias.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html">
-  <meta property="og:title" content="01. PCB vs PCBA — aihua">
-  <meta property="og:description" content="One is a bare board. The other is a finished assembly. The difference sounds small — until you need to order, inspect or talk about one.">
+  <meta property="og:title" content="PCB vs PCBA: What's the Difference? | aihua Lesson 01">
+  <meta property="og:description" content="PCB is the bare board; PCBA is the board with parts soldered on. See the 4 features that prove which one you hold — solder mask, silkscreen, pads, vias.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="01. PCB vs PCBA — aihua">
-  <meta name="twitter:description" content="One is a bare board. The other is a finished assembly. The difference sounds small — until you need to order, inspect or talk about one.">
+  <meta name="twitter:title" content="PCB vs PCBA: What's the Difference? | aihua Lesson 01">
+  <meta name="twitter:description" content="PCB is the bare board; PCBA is the board with parts soldered on. See the 4 features that prove which one you hold — solder mask, silkscreen, pads, vias.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html#article",
+      "headline": "PCB vs PCBA: what&#x27;s the difference?",
+      "name": "PCB vs PCBA: What's the Difference? | aihua Lesson 01",
+      "description": "PCB is the bare board; PCBA is the board with parts soldered on. See the 4 features that prove which one you hold — solder mask, silkscreen, pads, vias.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 01",
+          "item": "https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #4BE3A3;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 01</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 01</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-cutout">
-          <img src="assets/board-a64-1400.webp" alt="An Allwinner A64 development board with chips, connectors and headers mounted on it." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" sizes="(max-width: 980px) 92vw, 790px" src="assets/board-a64-1400.webp" alt="An Allwinner A64 development board with chips, connectors and headers mounted on it." width="1200" height="1000" fetchpriority="high">
           <figcaption>A finished PCBA: this A64 development board already carries its chips, connectors and passives.</figcaption>
         </figure>
       </header>
@@ -99,7 +172,7 @@
 <li>Pads — exposed metal landing sites where component leads or solder paste will go.</li>
 <li>Vias — small plated holes that connect copper layers inside a multilayer board.</li>
 </ul>
-<figure class="field-figure photo-cutout"><img src="assets/course/soldermask-colors.webp" alt="The same bare board design made with green, red, black, white and blue solder mask." loading="lazy" decoding="async"><figcaption>The same design in five solder-mask colours. Colour is mostly a choice; the traces and pads underneath do the work.</figcaption></figure>
+<figure class="field-figure photo-cutout"><img srcset="assets/course/soldermask-colors-480.webp 480w, assets/course/soldermask-colors.webp 688w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="688" height="378" src="assets/course/soldermask-colors.webp" alt="The same bare board design made with green, red, black, white and blue solder mask." loading="lazy" decoding="async"><figcaption>The same design in five solder-mask colours. Colour is mostly a choice; the traces and pads underneath do the work.</figcaption></figure>
 </section><section class="article-section" id="section-3">
 <h2>Why the difference matters</h2>
 <p>If you ask a fab house for a PCB, you are buying fabrication: etch the copper, drill the holes, apply the mask and finish the pads. If you ask for a PCBA, someone must also source the components, program the placement machines, solder the parts, test the joints and usually test the whole board.</p>
@@ -155,7 +228,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -172,6 +245,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

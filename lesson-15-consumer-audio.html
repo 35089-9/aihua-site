@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>15. Consumer audio — aihua</title>
-  <meta name="description" content="Audio boards live in a tug-of-war between low noise, high current and a case that keeps shrinking.">
+  <title>Reading a Consumer Audio Board: Codec, Analog, Ground</title>
+  <meta name="description" content="Where the analog path lives on a consumer audio board, how the codec is isolated, and why ground return matters more than parts.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html">
-  <meta property="og:title" content="15. Consumer audio — aihua">
-  <meta property="og:description" content="Audio boards live in a tug-of-war between low noise, high current and a case that keeps shrinking.">
+  <meta property="og:title" content="Reading a Consumer Audio Board: Codec, Analog, Ground">
+  <meta property="og:description" content="Where the analog path lives on a consumer audio board, how the codec is isolated, and why ground return matters more than parts.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="15. Consumer audio — aihua">
-  <meta name="twitter:description" content="Audio boards live in a tug-of-war between low noise, high current and a case that keeps shrinking.">
+  <meta name="twitter:title" content="Reading a Consumer Audio Board: Codec, Analog, Ground">
+  <meta name="twitter:description" content="Where the analog path lives on a consumer audio board, how the codec is isolated, and why ground return matters more than parts.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html#article",
+      "headline": "Consumer audio: signal, heat and tight spaces",
+      "name": "Reading a Consumer Audio Board: Codec, Analog, Ground | aihua 15",
+      "description": "Where the analog path lives on a consumer audio board, how the codec is isolated, and why ground return matters more than parts.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 15",
+          "item": "https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #8DCBFF;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 15</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 15</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-scene">
-          <img src="assets/course/audio-board.webp" alt="An AudioScape 760 v2 amplifier board with large electrolytic capacitors, a heatsink, relays and terminal blocks." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/course/audio-board-480.webp 480w, assets/course/audio-board-720.webp 720w, assets/course/audio-board.webp 801w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" src="assets/course/audio-board.webp" alt="An AudioScape 760 v2 amplifier board with large electrolytic capacitors, a heatsink, relays and terminal blocks." width="1200" height="1000" fetchpriority="high">
           <figcaption>An AudioScape 760 v2 audio board. Bulky capacitors, heatsinked devices and terminal blocks mark the high-current side. Photo: supplied material pack.</figcaption>
         </figure>
       </header>
@@ -98,7 +171,7 @@
 <h2>Consumer squeeze: many channels in little space</h2>
 <p>On the digital side of consumer electronics, the pressure is size. A smart-home hub or a phone packs dozens of connectors, converters and controllers into a small enclosure. The red StarHub board below repeats socket-and-driver channels across its surface: a visual lesson in how a hub scales by copying a proven block.</p>
 <p>Smaller products often move to high-density interconnect (HDI) for finer lines and microvias, or to rigid-flex boards that bend instead of using a cable. These technologies add cost and process steps, so they are chosen when the product genuinely needs them. Whether the product is a Hi-Fi board or a tiny hub, the same trade appears: performance, heat, size and cost pull in different directions.</p>
-<figure class="field-figure photo-cutout"><img src="assets/course/starhub-red-board.webp" alt="A red StarHub SH2 hub board with repeating columns of white sockets and driver chips." loading="lazy" decoding="async"><figcaption>A multi-channel hub: the same socket-and-driver block repeats across the red board. Photo: supplied material pack.</figcaption></figure>
+<figure class="field-figure photo-cutout"><img srcset="assets/course/starhub-red-board-480.webp 480w, assets/course/starhub-red-board-720.webp 720w, assets/course/starhub-red-board.webp 1105w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1105" height="696" src="assets/course/starhub-red-board.webp" alt="A red StarHub SH2 hub board with repeating columns of white sockets and driver chips." loading="lazy" decoding="async"><figcaption>A multi-channel hub: the same socket-and-driver block repeats across the red board. Photo: supplied material pack.</figcaption></figure>
 </section>
 
           <aside class="lesson-note">
@@ -150,7 +223,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -167,6 +240,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

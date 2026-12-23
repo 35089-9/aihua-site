@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>19. Inside the factory — aihua</title>
-  <meta name="description" content="Machines get the attention, but a PCB order moves through a chain of people, checks and hand-offs.">
+  <title>Inside a PCBA Factory: 8 Stations in Real Photos | aihua 19</title>
+  <meta name="description" content="Follow a real order across the factory floor in eight stops: incoming material, paste printing, placement, reflow, AOI, X-ray, ICT test and aging.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html">
-  <meta property="og:title" content="19. Inside the factory — aihua">
-  <meta property="og:description" content="Machines get the attention, but a PCB order moves through a chain of people, checks and hand-offs.">
+  <meta property="og:title" content="Inside a PCBA Factory: 8 Stations in Real Photos | aihua 19">
+  <meta property="og:description" content="Follow a real order across the factory floor in eight stops: incoming material, paste printing, placement, reflow, AOI, X-ray, ICT test and aging.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="19. Inside the factory — aihua">
-  <meta name="twitter:description" content="Machines get the attention, but a PCB order moves through a chain of people, checks and hand-offs.">
+  <meta name="twitter:title" content="Inside a PCBA Factory: 8 Stations in Real Photos | aihua 19">
+  <meta name="twitter:description" content="Follow a real order across the factory floor in eight stops: incoming material, paste printing, placement, reflow, AOI, X-ray, ICT test and aging.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html#article",
+      "headline": "Inside an SMT factory: who does what",
+      "name": "Inside a PCBA Factory: 8 Stations in Real Photos | aihua 19",
+      "description": "Follow a real order across the factory floor: material, printing, placement, reflow, AOI, X-ray, test and aging.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 19",
+          "item": "https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #FFD36E;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 19</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 19</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-scene">
-          <img src="assets/course/factory-gkg-yamaha.webp" alt="A GKG stencil printer beside a Yamaha placement line, with monitors, reels and control screens." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/course/factory-gkg-yamaha-480.webp 480w, assets/course/factory-gkg-yamaha-720.webp 720w, assets/course/factory-gkg-yamaha.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" src="assets/course/factory-gkg-yamaha.webp" alt="A GKG stencil printer beside a Yamaha placement line, with monitors, reels and control screens." width="1200" height="1000" fetchpriority="high">
           <figcaption>A GKG paste printer beside a Yamaha line. The monitor, feeder carts and status lights are all part of the production system. Photo: supplied material pack.</figcaption>
         </figure>
       </header>
@@ -94,7 +167,7 @@
 <h2>People behind the stations</h2>
 <p>A process or NPI engineer checks that a new product can be built, reviews the first article and owns the process window. Operators load feeders, verify part numbers, monitor print and placement quality and escalate alarms. Quality engineers investigate defects and audit inspection data. Maintenance keeps nozzles, cameras and ovens calibrated. Warehouse and planning teams manage ESD-safe storage, moisture control and kitting.</p>
 <p>The photo above shows why the floor is not just a row of machines: monitors, keyboards, feeder carts, status-light towers and control stations surround them. An operator watching a trend or a red light is part of the quality system.</p>
-<figure class="field-figure photo-cutout"><img src="assets/course/factory-gkg-g5.webp" alt="A GKG G5 SMT production line with control screens and feeder carts in a bright factory." loading="lazy" decoding="async"><figcaption>A GKG G5 line. Material, tooling, people and data meet at the machine; a clean floor alone says little about quality. Photo: supplied material pack.</figcaption></figure>
+<figure class="field-figure photo-cutout"><img srcset="assets/course/factory-gkg-g5-480.webp 480w, assets/course/factory-gkg-g5-720.webp 720w, assets/course/factory-gkg-g5.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="800" src="assets/course/factory-gkg-g5.webp" alt="A GKG G5 SMT production line with control screens and feeder carts in a bright factory." loading="lazy" decoding="async"><figcaption>A GKG G5 line. Material, tooling, people and data meet at the machine; a clean floor alone says little about quality. Photo: supplied material pack.</figcaption></figure>
 </section><section class="article-section" id="section-3">
 <h2>Material care before the line</h2>
 <p>Many failures begin before the first solder joint. Electrostatic discharge (ESD) can quietly damage a component that still passes a basic test. Sensitive parts are therefore stored in shielded packaging, handled at ESD-protected stations and tracked with wrist straps, mats and grounded tools.</p>
@@ -150,7 +223,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -167,6 +240,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

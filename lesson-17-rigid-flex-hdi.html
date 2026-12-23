@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>17. Rigid-flex &amp; HDI — aihua</title>
-  <meta name="description" content="When a product has to be thinner, lighter or fit a curve, ordinary rigid boards run out of room. Enter HDI and rigid-flex.">
+  <title>Rigid-Flex and HDI Boards: Microvias, Stack-ups, Cost</title>
+  <meta name="description" content="What makes rigid-flex and HDI different: microvia structure, stack-up choices, yield risk and where the cost actually comes from.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html">
-  <meta property="og:title" content="17. Rigid-flex &amp; HDI — aihua">
-  <meta property="og:description" content="When a product has to be thinner, lighter or fit a curve, ordinary rigid boards run out of room. Enter HDI and rigid-flex.">
+  <meta property="og:title" content="Rigid-Flex and HDI Boards: Microvias, Stack-ups, Cost">
+  <meta property="og:description" content="What makes rigid-flex and HDI different: microvia structure, stack-up choices, yield risk and where the cost actually comes from.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="17. Rigid-flex &amp; HDI — aihua">
-  <meta name="twitter:description" content="When a product has to be thinner, lighter or fit a curve, ordinary rigid boards run out of room. Enter HDI and rigid-flex.">
+  <meta name="twitter:title" content="Rigid-Flex and HDI Boards: Microvias, Stack-ups, Cost">
+  <meta name="twitter:description" content="What makes rigid-flex and HDI different: microvia structure, stack-up choices, yield risk and where the cost actually comes from.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html#article",
+      "headline": "Rigid-flex, HDI and the small-size playbook",
+      "name": "Rigid-Flex and HDI Boards: Microvias, Stack-ups, Cost | aihua 17",
+      "description": "What makes rigid-flex and HDI different: microvia structure, stack-up choices, yield risk and where the cost actually comes from.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 17",
+          "item": "https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #8DCBFF;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 17</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 17</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-cutout">
-          <img src="assets/course/rigidflex-panel.webp" alt="A five-up rigid-flex panel: green rigid board ends joined by amber flexible polyimide sections." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/course/rigidflex-panel-480.webp 480w, assets/course/rigidflex-panel.webp 624w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" src="assets/course/rigidflex-panel.webp" alt="A five-up rigid-flex panel: green rigid board ends joined by amber flexible polyimide sections." width="1200" height="1000" fetchpriority="high">
           <figcaption>A five-up rigid-flex panel. The amber sections are flexible polyimide; the green sections stay rigid. Photo: supplied material pack.</figcaption>
         </figure>
       </header>
@@ -94,7 +167,7 @@
 <h2>Rigid-flex: bend instead of plug</h2>
 <p>A rigid-flex board combines rigid sections, usually FR-4, with flexible polyimide layers laminated into the same stack-up. The flexible tails can fold inside a camera, wearable or compact instrument, replacing a cable and its two connectors. That saves space, weight and often a failure point.</p>
 <p>Designing flex needs different rules. Bend regions should avoid vias and sharp copper edges; the flex may need coverlay and stiffeners near connectors; bend radius and number of flex cycles matter. The photo above shows five identical units in one panel, each with a small rigid circuit area joined to golden flexible tails. The panel format improves handling during fabrication and assembly.</p>
-<figure class="field-figure photo-cutout"><img src="assets/course/hd-green-board.webp" alt="A green HDI-style circuit board with fine-pitch chips and densely packed SMD parts." loading="lazy" decoding="async"><figcaption>Dense pad fields and small parts are what HDI is built to serve — at the cost of tighter process windows. Photo: supplied material pack.</figcaption></figure>
+<figure class="field-figure photo-cutout"><img srcset="assets/course/hd-green-board-480.webp 480w, assets/course/hd-green-board.webp 535w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="535" height="556" src="assets/course/hd-green-board.webp" alt="A green HDI-style circuit board with fine-pitch chips and densely packed SMD parts." loading="lazy" decoding="async"><figcaption>Dense pad fields and small parts are what HDI is built to serve — at the cost of tighter process windows. Photo: supplied material pack.</figcaption></figure>
 </section><section class="article-section" id="section-3">
 <h2>What it costs you</h2>
 <p>HDI and rigid-flex are powerful, but they raise unit cost and reduce the number of factories that can build them comfortably. Prototype quantities can be expensive because tooling, materials and process development dominate. Rework is harder, and test access is tighter. A sensible design uses them when the product genuinely needs thinner, lighter or denser packaging — not simply to look advanced.</p>
@@ -149,7 +222,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -166,6 +239,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

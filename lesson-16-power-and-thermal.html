@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>16. Power &amp; heat — aihua</title>
-  <meta name="description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <title>Power and Thermal Design on a PCB: What to Look For</title>
+  <meta name="description" content="Read a power board: copper pours, current sense, thermal vias and creepage — and what each temperature limit means for the design.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html">
-  <meta property="og:title" content="16. Power &amp; heat — aihua">
-  <meta property="og:description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <meta property="og:title" content="Power and Thermal Design on a PCB: What to Look For">
+  <meta property="og:description" content="Read a power board: copper pours, current sense, thermal vias and creepage — and what each temperature limit means for the design.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="16. Power &amp; heat — aihua">
-  <meta name="twitter:description" content="Traces are resistors. Connectors have resistance. Every time current flows, some energy becomes heat — and heat changes everything.">
+  <meta name="twitter:title" content="Power and Thermal Design on a PCB: What to Look For">
+  <meta name="twitter:description" content="Read a power board: copper pours, current sense, thermal vias and creepage — and what each temperature limit means for the design.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html#article",
+      "headline": "Power and thermal: where current becomes heat",
+      "name": "Power and Thermal Design on a PCB: What to Look For | aihua 16",
+      "description": "Read a power board: copper pours, current sense, thermal vias, creepage and the temperature limits each choice implies.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 16",
+          "item": "https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #8DCBFF;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 16</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 16</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-cutout">
-          <img src="assets/course/copper-traces-back.webp" alt="The underside of a green PCB showing copper traces, plated holes and solder joints." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/course/copper-traces-back-480.webp 480w, assets/course/copper-traces-back.webp 584w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" src="assets/course/copper-traces-back.webp" alt="The underside of a green PCB showing copper traces, plated holes and solder joints." width="1200" height="1000" fetchpriority="high">
           <figcaption>Copper is both the conductor and a heat spreader. Width, thickness, length and vias all shape how well it does both jobs. Photo: supplied material pack.</figcaption>
         </figure>
       </header>
@@ -94,7 +167,7 @@
 <h2>Getting heat out of a small area</h2>
 <p>Heat leaves a hot component through every available path: its leads or thermal pad, the copper under it, nearby vias, the PCB material and moving air. A thermal via array under a power package is a set of small plated holes that carries heat down to a copper plane. An exposed pad soldered to a large copper region spreads heat sideways.</p>
 <p>When a fibre-glass board is not enough, a metal-core PCB (also called an insulated metal substrate) bonds the copper circuit to an aluminium base. That is common for high-power LEDs and some power stages. At board level you also see finned heatsinks, thermal interface pads and bulky inductors on industrial and audio boards — each is evidence of a heat path being planned.</p>
-<figure class="field-figure photo-cutout"><img src="assets/course/industrial-blue-board.webp" alt="A blue industrial control board with a finned heatsink, inductors and large capacitors." loading="lazy" decoding="async"><figcaption>A finned heatsink, large inductors and rows of capacitors all point to power conversion and heat management on the blue board.</figcaption></figure>
+<figure class="field-figure photo-cutout"><img srcset="assets/course/industrial-blue-board-480.webp 480w, assets/course/industrial-blue-board-720.webp 720w, assets/course/industrial-blue-board.webp 1127w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1127" height="628" src="assets/course/industrial-blue-board.webp" alt="A blue industrial control board with a finned heatsink, inductors and large capacitors." loading="lazy" decoding="async"><figcaption>A finned heatsink, large inductors and rows of capacitors all point to power conversion and heat management on the blue board.</figcaption></figure>
 </section><section class="article-section" id="section-3">
 <h2>Working with margins</h2>
 <p>Derating means running parts below their maximum ratings: a capacitor rated for 105°C is not automatically happy at 105°C for ten years, and a connector rated for 3 A may run warm at 2.5 A. Engineers balance voltage, current, temperature and lifetime. Hot spots are especially dangerous because heat accelerates chemical ageing in capacitors and semiconductor junctions.</p>
@@ -150,7 +223,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -167,6 +240,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

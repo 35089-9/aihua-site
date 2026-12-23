@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>Inside the factory — aihua</title>
-  <meta name="description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <title>Inside a PCB Factory: 8 Stations from Paste to Test | aihua</title>
+  <meta name="description" content="Walk a real PCBA line: incoming material, solder-paste printing, placement, reflow, AOI, X-ray, test and aging — what each station does and what to check.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/factory.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/factory.html">
-  <meta property="og:title" content="Inside the factory — aihua">
-  <meta property="og:description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <meta property="og:title" content="Inside a PCB Factory: 8 Stations from Paste to Test | aihua">
+  <meta property="og:description" content="Walk a real PCBA line: incoming material, solder-paste printing, placement, reflow, AOI, X-ray, test and aging — what each station does and what to check.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Inside the factory — aihua">
-  <meta name="twitter:description" content="An eight-stop visual tour of a real PCB assembly factory: incoming checks, solder-paste printing, pick-and-place, reflow, AOI, X-ray, assembly, test and aging.">
+  <meta name="twitter:title" content="Inside a PCB Factory: 8 Stations from Paste to Test | aihua">
+  <meta name="twitter:description" content="Walk a real PCBA line: incoming material, solder-paste printing, placement, reflow, AOI, X-ray, test and aging — what each station does and what to check.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,70 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://35089-9.github.io/aihua-site/factory.html#webpage",
+      "url": "https://35089-9.github.io/aihua-site/factory.html",
+      "name": "Inside a PCB Factory: 8 Stations from Paste to Test | aihua",
+      "description": "Walk a real PCBA line: incoming material, solder-paste printing, placement, reflow, AOI, X-ray, test and aging — what each station does and what to check.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#website"
+      },
+      "about": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://35089-9.github.io/aihua-site/#organization",
+      "name": "aihua",
+      "alternateName": "aihua PCB Starter Lab",
+      "url": "https://35089-9.github.io/aihua-site/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://35089-9.github.io/aihua-site/assets/aihua-icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "aihua publishes a free PCB / PCBA starter course: 24 lessons across four tracks, a 14-board atlas, an 8-stop factory walkthrough and a 124-term glossary.",
+      "sameAs": [
+        "https://github.com/35089-9"
+      ]
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Inside the factory",
+          "item": "https://35089-9.github.io/aihua-site/factory.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body class="subpage">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +98,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +108,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html" aria-current="page">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +124,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Inside the factory</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Inside the factory</span></nav>
       <header class="factory-intro">
         <div>
           <div class="section-kicker">FACTORY WALKTHROUGH <em>8 STOPS</em></div>
@@ -76,7 +140,7 @@
       </header>
       <article class="station" id="stop-1">
           <figure class="station-media">
-            <img src="assets/course/iqc-station.webp" alt="Incoming quality-control station with inspectors at a lit bench, computer and paper records." loading="lazy" decoding="async">
+            <img srcset="assets/course/iqc-station-480.webp 480w, assets/course/iqc-station-720.webp 720w, assets/course/iqc-station.webp 801w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="801" height="565" src="assets/course/iqc-station.webp" alt="Incoming quality-control station with inspectors at a lit bench, computer and paper records." loading="lazy" decoding="async">
             <figcaption>An incoming-quality inspection area. Materials are checked before they become part of an order. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -87,7 +151,7 @@
           </div>
         </article><article class="station" id="stop-2">
           <figure class="station-media">
-            <img src="assets/course/factory-print-stencil.webp" alt="Close view inside a solder paste printer, with squeegee hardware above a stencil and PCB." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-print-stencil-480.webp 480w, assets/course/factory-print-stencil-720.webp 720w, assets/course/factory-print-stencil.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="800" src="assets/course/factory-print-stencil.webp" alt="Close view inside a solder paste printer, with squeegee hardware above a stencil and PCB." loading="lazy" decoding="async">
             <figcaption>Inside a paste printer. A squeegee forces solder paste through laser-cut stencil openings. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -98,7 +162,7 @@
           </div>
         </article><article class="station" id="stop-3">
           <figure class="station-media">
-            <img src="assets/course/factory-pick-place.webp" alt="Yamaha YS24 pick-and-place machines with many feeder reels and component tape carts." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-pick-place-480.webp 480w, assets/course/factory-pick-place-720.webp 720w, assets/course/factory-pick-place.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="800" src="assets/course/factory-pick-place.webp" alt="Yamaha YS24 pick-and-place machines with many feeder reels and component tape carts." loading="lazy" decoding="async">
             <figcaption>A Yamaha placement line with feeder carts. Vacuum nozzles lift parts from reels and place them on paste. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -109,7 +173,7 @@
           </div>
         </article><article class="station" id="stop-4">
           <figure class="station-media">
-            <img src="assets/course/factory-reflow.webp" alt="A reflow oven on a production floor with a control monitor showing multiple temperature zones." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-reflow-480.webp 480w, assets/course/factory-reflow-720.webp 720w, assets/course/factory-reflow.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="674" src="assets/course/factory-reflow.webp" alt="A reflow oven on a production floor with a control monitor showing multiple temperature zones." loading="lazy" decoding="async">
             <figcaption>A reflow oven and its zone-control screen. The temperature profile is chosen for the assembly. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -120,7 +184,7 @@
           </div>
         </article><article class="station" id="stop-5">
           <figure class="station-media">
-            <img src="assets/course/factory-aoi.webp" alt="A worker seated in front of an AOI machine whose screen shows a magnified view of circuit boards." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-aoi-480.webp 480w, assets/course/factory-aoi-720.webp 720w, assets/course/factory-aoi.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="674" src="assets/course/factory-aoi.webp" alt="A worker seated in front of an AOI machine whose screen shows a magnified view of circuit boards." loading="lazy" decoding="async">
             <figcaption>An operator at an automated optical inspection station. The camera system compares boards against programmed criteria. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -131,7 +195,7 @@
           </div>
         </article><article class="station" id="stop-6">
           <figure class="station-media">
-            <img src="assets/course/factory-xray.webp" alt="An X-ray inspection machine with a monitor and keyboard in a metrology room." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-xray-480.webp 480w, assets/course/factory-xray-720.webp 720w, assets/course/factory-xray.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="800" src="assets/course/factory-xray.webp" alt="An X-ray inspection machine with a monitor and keyboard in a metrology room." loading="lazy" decoding="async">
             <figcaption>An X-ray inspection system. It is used for hidden solder joints such as BGAs and bottom-terminated packages. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -142,7 +206,7 @@
           </div>
         </article><article class="station" id="stop-7">
           <figure class="station-media">
-            <img src="assets/course/factory-ict-test.webp" alt="Workers at long benches performing assembly and testing with fixtures, monitors and red mats." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-ict-test-480.webp 480w, assets/course/factory-ict-test-720.webp 720w, assets/course/factory-ict-test.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="674" src="assets/course/factory-ict-test.webp" alt="Workers at long benches performing assembly and testing with fixtures, monitors and red mats." loading="lazy" decoding="async">
             <figcaption>Assembly and test benches. Through-hole parts, cables and test fixtures often finish what the SMT line started. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -153,7 +217,7 @@
           </div>
         </article><article class="station" id="stop-8">
           <figure class="station-media">
-            <img src="assets/course/factory-aging.webp" alt="Aging racks carrying powered circuit boards with glowing LEDs while a worker inspects them." loading="lazy" decoding="async">
+            <img srcset="assets/course/factory-aging-480.webp 480w, assets/course/factory-aging-720.webp 720w, assets/course/factory-aging.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" width="1200" height="800" src="assets/course/factory-aging.webp" alt="Aging racks carrying powered circuit boards with glowing LEDs while a worker inspects them." loading="lazy" decoding="async">
             <figcaption>Powered boards on an aging rack. Burn-in can expose early failures before a product ships. Photo: supplied material pack.</figcaption>
           </figure>
           <div class="station-copy">
@@ -179,7 +243,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -196,6 +260,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>

@@ -1,0 +1,46 @@
+# aihua — PCB Starter Lab
+
+> A free PCB / PCBA starter course: 24 short lessons in four tracks, a 14-board atlas of real boards, an 8-stop factory walkthrough and a 124-term glossary. Learn to read a board first.
+
+## Start here
+
+- [Home](https://35089-9.github.io/aihua-site/): what the course covers and where to begin
+- [Course library](https://35089-9.github.io/aihua-site/courses.html): all 24 lessons in four tracks
+- [Board atlas](https://35089-9.github.io/aihua-site/boards.html): 14 real PCB / PCBA boards with what to notice
+- [Inside the factory](https://35089-9.github.io/aihua-site/factory.html): 8 stations from incoming material to test
+- [Glossary](https://35089-9.github.io/aihua-site/glossary.html): 124 PCB / PCBA terms in plain English
+- [About](https://35089-9.github.io/aihua-site/about.html): what the site is and how the lessons are built
+- [Contact](https://35089-9.github.io/aihua-site/contact.html): questions, corrections and course enrollment
+
+## Lessons
+
+- [lesson-01-pcb-vs-pcba.html](https://35089-9.github.io/aihua-site/lesson-01-pcb-vs-pcba.html)
+- [lesson-02-meet-the-a64-board.html](https://35089-9.github.io/aihua-site/lesson-02-meet-the-a64-board.html)
+- [lesson-03-reading-a-board.html](https://35089-9.github.io/aihua-site/lesson-03-reading-a-board.html)
+- [lesson-04-from-idea-to-files.html](https://35089-9.github.io/aihua-site/lesson-04-from-idea-to-files.html)
+- [lesson-05-dfm-and-panelization.html](https://35089-9.github.io/aihua-site/lesson-05-dfm-and-panelization.html)
+- [lesson-06-first-board-read.html](https://35089-9.github.io/aihua-site/lesson-06-first-board-read.html)
+- [lesson-07-how-a-pcb-is-made.html](https://35089-9.github.io/aihua-site/lesson-07-how-a-pcb-is-made.html)
+- [lesson-08-masks-and-finishes.html](https://35089-9.github.io/aihua-site/lesson-08-masks-and-finishes.html)
+- [lesson-09-smt-line.html](https://35089-9.github.io/aihua-site/lesson-09-smt-line.html)
+- [lesson-10-through-hole-and-coatings.html](https://35089-9.github.io/aihua-site/lesson-10-through-hole-and-coatings.html)
+- [lesson-11-inspection-tools.html](https://35089-9.github.io/aihua-site/lesson-11-inspection-tools.html)
+- [lesson-12-quality-and-traceability.html](https://35089-9.github.io/aihua-site/lesson-12-quality-and-traceability.html)
+- [lesson-13-industrial-control.html](https://35089-9.github.io/aihua-site/lesson-13-industrial-control.html)
+- [lesson-14-communication-iot.html](https://35089-9.github.io/aihua-site/lesson-14-communication-iot.html)
+- [lesson-15-consumer-audio.html](https://35089-9.github.io/aihua-site/lesson-15-consumer-audio.html)
+- [lesson-16-power-and-thermal.html](https://35089-9.github.io/aihua-site/lesson-16-power-and-thermal.html)
+- [lesson-17-rigid-flex-hdi.html](https://35089-9.github.io/aihua-site/lesson-17-rigid-flex-hdi.html)
+- [lesson-18-compare-three-boards.html](https://35089-9.github.io/aihua-site/lesson-18-compare-three-boards.html)
+- [lesson-19-inside-the-factory.html](https://35089-9.github.io/aihua-site/lesson-19-inside-the-factory.html)
+- [lesson-20-certifications-decoded.html](https://35089-9.github.io/aihua-site/lesson-20-certifications-decoded.html)
+- [lesson-21-quality-documents.html](https://35089-9.github.io/aihua-site/lesson-21-quality-documents.html)
+- [lesson-22-supplier-questions.html](https://35089-9.github.io/aihua-site/lesson-22-supplier-questions.html)
+- [lesson-23-cost-and-volume.html](https://35089-9.github.io/aihua-site/lesson-23-cost-and-volume.html)
+- [lesson-24-capstone-read-a-board.html](https://35089-9.github.io/aihua-site/lesson-24-capstone-read-a-board.html)
+
+## Notes
+
+- Written in English, beginner level, no login or paywall.
+- Photos come from a supplied Huaxing PCBA material pack; the course is educational and does not replace the current IPC / ISO standards.
+- Corrections welcome through the contact page.

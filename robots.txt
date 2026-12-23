@@ -1,4 +1,9 @@
+# Crawlers read robots.txt only from the origin root: https://35089-9.github.io/robots.txt
+# This copy rides along with the project site; the root copy is the one that counts.
 User-agent: *
 Allow: /
+
+# Optional AI-crawler policy (uncomment to opt in explicitly):
+# Content-Signal: search=yes, ai-train=yes, ai-input=yes
 
 Sitemap: https://35089-9.github.io/aihua-site/sitemap.xml

@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0B1218">
-  <title>09. SMT line — aihua</title>
-  <meta name="description" content="Most modern electronics are assembled on a three-step line: print solder paste, place components, reflow the solder. Each step has a narrow window for success.">
+  <title>Inside an SMT Line: Paste, Placement, Reflow | aihua</title>
+  <meta name="description" content="Station by station through an SMT line: solder-paste printing, pick-and-place, reflow profile — and the defects each step creates and hides.">
   <link rel="canonical" href="https://35089-9.github.io/aihua-site/lesson-09-smt-line.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="aihua">
   <meta property="og:url" content="https://35089-9.github.io/aihua-site/lesson-09-smt-line.html">
-  <meta property="og:title" content="09. SMT line — aihua">
-  <meta property="og:description" content="Most modern electronics are assembled on a three-step line: print solder paste, place components, reflow the solder. Each step has a narrow window for success.">
+  <meta property="og:title" content="Inside an SMT Line: Paste, Placement, Reflow | aihua">
+  <meta property="og:description" content="Station by station through an SMT line: solder-paste printing, pick-and-place, reflow profile — and the defects each step creates and hides.">
   <meta property="og:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="09. SMT line — aihua">
-  <meta name="twitter:description" content="Most modern electronics are assembled on a three-step line: print solder paste, place components, reflow the solder. Each step has a narrow window for success.">
+  <meta name="twitter:title" content="Inside an SMT Line: Paste, Placement, Reflow | aihua">
+  <meta name="twitter:description" content="Station by station through an SMT line: solder-paste printing, pick-and-place, reflow profile — and the defects each step creates and hides.">
   <meta name="twitter:image" content="https://35089-9.github.io/aihua-site/assets/og-cover.png">
   <link rel="icon" href="./assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -27,6 +27,79 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./learn.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://35089-9.github.io/aihua-site/lesson-09-smt-line.html#article",
+      "headline": "The SMT line: print, place, reflow",
+      "name": "Inside an SMT Line: Paste, Placement, Reflow | aihua Lesson 09",
+      "description": "Station by station: solder-paste printing, pick-and-place, reflow profile, and the defects each step creates.",
+      "url": "https://35089-9.github.io/aihua-site/lesson-09-smt-line.html",
+      "inLanguage": "en",
+      "educationalLevel": "Beginner",
+      "learningResourceType": "lesson",
+      "isPartOf": {
+        "@id": "https://35089-9.github.io/aihua-site/#course"
+      },
+      "author": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "publisher": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      },
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": "https://35089-9.github.io/aihua-site/lesson-09-smt-line.html"
+    },
+    {
+      "@type": "Course",
+      "@id": "https://35089-9.github.io/aihua-site/#course",
+      "name": "PCB STARTER LAB — learn to read a board",
+      "provider": {
+        "@id": "https://35089-9.github.io/aihua-site/#organization"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://35089-9.github.io/aihua-site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Course library",
+          "item": "https://35089-9.github.io/aihua-site/courses.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lesson 09",
+          "item": "https://35089-9.github.io/aihua-site/lesson-09-smt-line.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preload" as="image" imagesrcset="assets/board-a64-480.webp 480w, assets/board-a64-800.webp 800w, assets/board-a64-1400.webp 1400w" imagesizes="(max-width: 980px) 92vw, 790px">
 </head>
 <body class="subpage lesson-page" style="--track-accent: #FF9F43;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +107,7 @@
 
   <header class="site-header" id="top">
     <div class="container header-row">
-      <a class="brand" href="index.html" aria-label="aihua — home">
+      <a class="brand" href="./" aria-label="aihua — home">
         <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
         <span class="brand-copy">
           <span class="brand-name">aihua</span>
@@ -44,7 +117,7 @@
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="courses.html" aria-current="page">Lessons</a>
-        <a href="index.html#board">Board lab</a>
+        <a href="./#board">Board lab</a>
         <a href="boards.html">Board atlas</a>
         <a href="factory.html">Factory</a>
         <a href="glossary.html">Glossary</a>
@@ -60,7 +133,7 @@
 
   <main id="main" class="subpage-main">
     <div class="learn-wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 09</span></nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="slash" aria-hidden="true">/</span><a href="courses.html">Course library</a><span class="slash" aria-hidden="true">/</span><span aria-current="page">Lesson 09</span></nav>
 
       <header class="lesson-header">
         <div class="lesson-head-copy">
@@ -74,7 +147,7 @@
           </div>
         </div>
         <figure class="lesson-hero-media photo-scene">
-          <img src="assets/course/factory-print-stencil.webp" alt="Inside a solder-paste printer, a metal squeegee assembly sits above a stencil and PCB." width="1200" height="1000" fetchpriority="high">
+          <img srcset="assets/course/factory-print-stencil-480.webp 480w, assets/course/factory-print-stencil-720.webp 720w, assets/course/factory-print-stencil.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 980px) 46vw, 30vw" src="assets/course/factory-print-stencil.webp" alt="Inside a solder-paste printer, a metal squeegee assembly sits above a stencil and PCB." width="1200" height="1000" fetchpriority="high">
           <figcaption>Inside a solder-paste printer. The metal stencil controls exactly where paste lands. Photo: supplied material pack.</figcaption>
         </figure>
       </header>
@@ -153,7 +226,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-main">
-        <a class="brand footer-brand" href="index.html" aria-label="aihua — home">
+        <a class="brand footer-brand" href="./" aria-label="aihua — home">
           <img class="brand-icon" src="assets/aihua-icon.png" width="52" height="52" alt="">
           <span class="brand-copy">
             <span class="brand-name">aihua</span>
@@ -170,6 +243,7 @@
         <span>© 2026 aihua · PCB / PCBA Starter Lab</span>
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="courses.html">Course library</a>
+          <a href="about.html">About</a>
           <a href="boards.html">Board atlas</a>
           <a href="factory.html">Inside the factory</a>
           <a href="glossary.html">Glossary</a>
