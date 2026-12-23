@@ -1,7 +1,7 @@
 {
   "name": "aihua — Learn to read a board first",
   "short_name": "aihua",
-  "description": "A friendly PCB / PCBA starter course with 24 lessons, a real-board atlas and a factory walkthrough.",
+  "description": "A friendly PCB / PCBA starter course with 24 lessons, a real-board atlas, a factory walkthrough, a glossary and an inquiry form.",
   "start_url": "./",
   "scope": "./",
   "id": "./",

@@ -16,8 +16,17 @@
 - **Board Atlas 板卡图鉴**：`boards.html`，14 块真实板卡，按工业 / IoT / 音频消费 / PCB 工艺四类筛选。
 - **Inside the Factory 工厂页**：`factory.html`，8 个真实工位的图文导览，从来料检验到老化出货。
 - **Glossary 术语表**：`glossary.html`，124 个术语，支持输入即时搜索和空结果提示。
+- **Contact 咨询 / 报名页**：`contact.html`，首页尾部、课程库、页头与页脚都有入口。表单提交后同时执行两件事：① 通过 FormSubmit 发邮件到 `3508912539@qq.com`；② 以 `source = sxd25-09` 提交到文档指定的班级统一询盘系统，并带 `site_url`、`page`、`_honey` 字段。
+- **表单安全**：`contact.js` 用 `e.preventDefault()` 阻止跳页，带隐藏蜜罐 `_honey`，提交期间禁用按钮；成功、重试和网络错误都有 `role="status"` 提示。页面没有 `mailto:` 链接。
 - **真正可用的学习进度**：完成按钮、下一课 CTA、课程卡勾选、轨道进度和进度条全部同步；数据仅保存在当前浏览器的 `localStorage`，键为 `aihua.progress.v2`，不需要账号。
-- **素材利用**：课程配图、板卡图和工厂页照片来自 `深信大-素材包-20261222`，共新增 24 张优化后的 WebP / 透明底图；所有照片均做体积优化，页面无外部网络请求。
+- **素材利用**：课程配图、板卡图和工厂页照片来自 `深信大-素材包-20261222`，共新增 24 张优化后的 WebP / 透明底图；所有照片均做体积优化。除询盘表单的两次提交外，页面无外部资源请求。
+
+## 询盘接入说明
+
+- 来源文档：`sxd25-询盘接入.md`。`MY_EMAIL` 已设置为 `3508912539@qq.com`；`SITE_ID` 目前设置为 `sxd25-09`，是根据 GitHub 用户名 `35089-9` 末尾的 `9` 推定的。**若老师给你的编号不是 `sxd25-09`，只需修改 `contact.js` 顶部的 `SITE_ID`，重新部署即可。**
+- 提交接口：`https://inquiry-proxy.cpu152650311.workers.dev/inquiry`；邮件接口：`https://formsubmit.co/ajax/3508912539@qq.com`。
+- **首次发信激活**：站点首次提交后，QQ 邮箱会收到 FormSubmit 的一封确认邮件，需要在该邮件里点一次「Confirm / Activate」。之后同一邮箱的转交通知才会持续到达。这一步只能由邮箱主人完成。
+- 由于当前构建环境对 `workers.dev` 的网络连接被重置，本次未能在这里完成真实的端到端提交验证；请在线上页面提交一条测试（`Name=TEST-01`，`Message=TEST from sxd25-09`）确认页面提示、邮箱邮件和老师端可见性。
 
 ## 域名与部署
 
@@ -36,7 +45,9 @@ aihua-site/
 ├── boards.html                   # Board Atlas
 ├── factory.html                  # 工厂导览
 ├── glossary.html                 # 术语表
+├── contact.html                  # 咨询 / 报名表单页
 ├── curriculum.js                 # 供进度逻辑使用的课程清单（自动生成）
+├── contact.js                    # 询盘双通道提交脚本
 ├── app.js                        # HUD、进度、小测、筛选、搜索全部交互
 ├── styles.css                    # 原首页设计系统与响应式样式
 ├── learn.css                     # 课程 / 图谱 / 工厂 / 术语及首页扩展区样式
@@ -59,7 +70,7 @@ aihua-site/
 - 预览目录：`python -m http.server 8765 --bind 127.0.0.1 --directory aihua-site`，然后打开 `http://127.0.0.1:8765/`。
 - 课程的结构化内容源在同级 `.build-tools/curriculum.py`；修改后运行 `python .build-tools/build_site.py` 生成 24 个课程页、课程库、图谱、工厂页、术语表、`curriculum.js`、`sitemap.xml`、`robots.txt` 和 manifest。
 - 首页 `index.html` 是单独维护的设计母版；轨道卡片的标题、顺序和颜色来自同一份课程数据（由 `.build-tools/update_home.py` 首次生成），日常改课只需重新运行 `build_site.py` 不会改动首页。
-- `.build-tools/audit_site.mjs` 是完整验收脚本（29 页、交互、响应式、控制台 / 网络错误）。
+- `.build-tools/audit_site.mjs` 是完整验收脚本（30 页、交互、响应式、控制台 / 网络错误）。
 
 ## 内容与准确性说明
 
