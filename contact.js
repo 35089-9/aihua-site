@@ -3,14 +3,14 @@
  *
  * Each submission does two things at once:
  *   1. sends the inquiry to the site owner's QQ mailbox through FormSubmit;
- *   2. submits the inquiry to the class inquiry system with source = SITE_ID.
+ *   2. submits the inquiry to the class inquiry system with source = SOURCE.
  *
- * Set SITE_ID to the teacher-assigned ID (sxd25-01 … sxd25-12).
+ * SOURCE is the student's name in the class inquiry system ("皮皮").
  */
 (function () {
   "use strict";
 
-  var SITE_ID = "sxd25-09";
+  var SOURCE = "皮皮";
   var MY_EMAIL = "3508912539@qq.com";
   var ENDPOINT = "https://inquiry-proxy.cpu152650311.workers.dev/inquiry";
 
@@ -58,7 +58,7 @@
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        source: SITE_ID,
+        source: SOURCE,
         name: payload.name,
         email: payload.email,
         company: payload.company,

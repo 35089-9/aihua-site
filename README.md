@@ -16,17 +16,17 @@
 - **Board Atlas 板卡图鉴**：`boards.html`，14 块真实板卡，按工业 / IoT / 音频消费 / PCB 工艺四类筛选。
 - **Inside the Factory 工厂页**：`factory.html`，8 个真实工位的图文导览，从来料检验到老化出货。
 - **Glossary 术语表**：`glossary.html`，124 个术语，支持输入即时搜索和空结果提示。
-- **Contact 咨询 / 报名页**：`contact.html`，首页尾部、课程库、页头与页脚都有入口。表单提交后同时执行两件事：① 通过 FormSubmit 发邮件到 `3508912539@qq.com`；② 以 `source = sxd25-09` 提交到文档指定的班级统一询盘系统，并带 `site_url`、`page`、`_honey` 字段。
+- **Contact 咨询 / 报名页**：`contact.html`，首页尾部、课程库、页头与页脚都有入口。表单提交后同时执行两件事：① 通过 FormSubmit 发邮件到 `3508912539@qq.com`；② 以 `source = 皮皮` 提交到文档指定的班级统一询盘系统，并带 `site_url`、`page`、`_honey` 字段。
 - **表单安全**：`contact.js` 用 `e.preventDefault()` 阻止跳页，带隐藏蜜罐 `_honey`，提交期间禁用按钮；成功、重试和网络错误都有 `role="status"` 提示。页面没有 `mailto:` 链接。
 - **真正可用的学习进度**：完成按钮、下一课 CTA、课程卡勾选、轨道进度和进度条全部同步；数据仅保存在当前浏览器的 `localStorage`，键为 `aihua.progress.v2`，不需要账号。
 - **素材利用**：课程配图、板卡图和工厂页照片来自 `深信大-素材包-20261222`，共新增 24 张优化后的 WebP / 透明底图；所有照片均做体积优化。除询盘表单的两次提交外，页面无外部资源请求。
 
 ## 询盘接入说明
 
-- 来源文档：`sxd25-询盘接入.md`。`MY_EMAIL` 已设置为 `3508912539@qq.com`；`SITE_ID` 目前设置为 `sxd25-09`，是根据 GitHub 用户名 `35089-9` 末尾的 `9` 推定的。**若老师给你的编号不是 `sxd25-09`，只需修改 `contact.js` 顶部的 `SITE_ID`，重新部署即可。**
+- 来源文档：`sxd25-询盘接入-只需要填写名字.md`。`MY_EMAIL` 已设置为 `3508912539@qq.com`；`SOURCE` 已设置为姓名 `皮皮`（不需要站点编号，班级系统按名字录入）。
 - 提交接口：`https://inquiry-proxy.cpu152650311.workers.dev/inquiry`；邮件接口：`https://formsubmit.co/ajax/3508912539@qq.com`。
 - **首次发信激活**：站点首次提交后，QQ 邮箱会收到 FormSubmit 的一封确认邮件，需要在该邮件里点一次「Confirm / Activate」。之后同一邮箱的转交通知才会持续到达。这一步只能由邮箱主人完成。
-- 2026-12-23 已在线上页面提交 `Name=TEST-01` / `Message=TEST from sxd25-09`：邮件端 FormSubmit 返回 HTTP 200，并提示该邮箱需要首次 Activation（激活邮件已发到 QQ 邮箱）；当前网络访问 `workers.dev` 为 `ERR_CONNECTION_TIMED_OUT`，所以班级系统端未能在本机完成验证。点击 QQ 邮箱里的 FormSubmit 激活链接后，请再在线上提交一次确认。
+- 2026-12-23 已在线上页面提交 `Name=TEST-01` 测试：邮件端 FormSubmit 返回 HTTP 200，并提示该邮箱需要首次 Activation（激活邮件已发到 QQ 邮箱）；当前网络访问 `workers.dev` 为 `ERR_CONNECTION_TIMED_OUT`，所以班级系统端未能在本机完成验证。点击 QQ 邮箱里的 FormSubmit 激活链接后，请再在线上提交一次确认。
 
 ## 域名与部署
 
