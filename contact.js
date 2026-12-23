@@ -46,7 +46,12 @@
         message: payload.message,
         _subject: "网站询盘 · " + payload.name
       })
-    }).catch(function () { return null; });
+    }).then(function (response) {
+      if (!response.ok) return { ok: false, message: "" };
+      return response.json().then(function (body) {
+        return { ok: !!body && String(body.success) === "true", message: (body && body.message) || "" };
+      }).catch(function () { return { ok: false, message: "" }; });
+    }).catch(function () { return { ok: false, message: "" }; });
 
     /* 2 · Submit the same inquiry to the class inquiry system. */
     var p2 = fetch(ENDPOINT, {
@@ -62,17 +67,21 @@
         page: location.pathname,
         _honey: honey
       })
-    }).then(function (response) { return response.json(); });
+    }).then(function (response) { return response.json(); }).catch(function () { return null; });
 
     Promise.all([p1, p2]).then(function (result) {
+      var mail = result[0] || { ok: false };
       var j = result[1];
       if (j && j.success) {
         st.className = "inq-status is-success";
         st.textContent = "Thank you — your inquiry has been received.";
         form.reset();
+      } else if (mail.ok) {
+        st.className = "inq-status is-partial";
+        st.textContent = "Your message reached the aihua inbox. The class inquiry system did not confirm — please try again later.";
       } else {
         st.className = "inq-status is-error";
-        st.textContent = (j && j.message) || "Please fill in name, email and message.";
+        st.textContent = (j && j.message) || "Network error — please try again.";
       }
     }).catch(function () {
       st.className = "inq-status is-error";

@@ -26,7 +26,7 @@
 - 来源文档：`sxd25-询盘接入.md`。`MY_EMAIL` 已设置为 `3508912539@qq.com`；`SITE_ID` 目前设置为 `sxd25-09`，是根据 GitHub 用户名 `35089-9` 末尾的 `9` 推定的。**若老师给你的编号不是 `sxd25-09`，只需修改 `contact.js` 顶部的 `SITE_ID`，重新部署即可。**
 - 提交接口：`https://inquiry-proxy.cpu152650311.workers.dev/inquiry`；邮件接口：`https://formsubmit.co/ajax/3508912539@qq.com`。
 - **首次发信激活**：站点首次提交后，QQ 邮箱会收到 FormSubmit 的一封确认邮件，需要在该邮件里点一次「Confirm / Activate」。之后同一邮箱的转交通知才会持续到达。这一步只能由邮箱主人完成。
-- 由于当前构建环境对 `workers.dev` 的网络连接被重置，本次未能在这里完成真实的端到端提交验证；请在线上页面提交一条测试（`Name=TEST-01`，`Message=TEST from sxd25-09`）确认页面提示、邮箱邮件和老师端可见性。
+- 2026-12-23 已在线上页面提交 `Name=TEST-01` / `Message=TEST from sxd25-09`：邮件端 FormSubmit 返回 HTTP 200，并提示该邮箱需要首次 Activation（激活邮件已发到 QQ 邮箱）；当前网络访问 `workers.dev` 为 `ERR_CONNECTION_TIMED_OUT`，所以班级系统端未能在本机完成验证。点击 QQ 邮箱里的 FormSubmit 激活链接后，请再在线上提交一次确认。
 
 ## 域名与部署
 
